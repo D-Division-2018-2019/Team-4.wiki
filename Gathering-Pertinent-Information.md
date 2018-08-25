@@ -1,0 +1,3 @@
+**# Gathering Pertinent Information**
+
+***
