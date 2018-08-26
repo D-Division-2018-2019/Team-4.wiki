@@ -14,7 +14,7 @@ There are four main purpose that pick and place are used for -<br>
               parts and randomly mixed and place it in required area.<br>
 4.**Inspection**:Vision systems can monitor and detect defective products, and then the pick and place robot can remove 
                  the defective product.<br>
-While pick and place robots are used in number of different ways,the four types of applications listed above are some of the most common in today's manufacturing facilities.[1]<br>
+While pick and place robots are used in number of different ways,the four types of applications listed above are some of the most common in today's manufacturing facilities.[1]<br><br>
 ![Image of pick and place robot](https://www.coolthings.com/wp-content/uploads/2017/04/righthand-robotics-rightpick-robot-arm-1.jpg)<br>
 A pick and place robot[2]<br>
 <br>
