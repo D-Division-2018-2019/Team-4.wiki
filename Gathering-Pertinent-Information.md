@@ -21,5 +21,5 @@ A pick and place robot[2]<br>
 
 ## **References**
 ***
-[1].Robotics online marketing team,(03/13/2018),Pick and Place Robots: What Are They Used For and How Do They Benefit Manufacturers?,https://www.robotics.org/blog-article.cfm/Pick-and-Place-Robots-What-Are-They-Used-For-and-How-Do-They-Benefit-Manufacturers/88<br>,
+[1].Robotics online marketing team,(03/13/2018),Pick and Place Robots: What Are They Used For and How Do They Benefit Manufacturers?,https://www.robotics.org/blog-article.cfm/Pick-and-Place-Robots-What-Are-They-Used-For-and-How-Do-They-Benefit-Manufacturers/88<br>
 [2].image-https://www.coolthings.com/wp-content/uploads/2017/04/righthand-robotics-rightpick-robot-arm-1.jpg,<br>website-https://www.coolthings.com/righthand-robotics-rightpick-pick-and-place-robot/
