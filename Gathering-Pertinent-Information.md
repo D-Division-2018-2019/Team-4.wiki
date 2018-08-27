@@ -42,7 +42,7 @@ Pick N Place robot is a basic level robot for beginners and leaders to learn all
 4. Pick and place operation by gripper<br>
 5. Easy circuit implementation<br>
 <br>
-**Step 2: Components required** <br>
+**Step 2:Components required**<br>
 * Robotic arm kit(which includes 4 geared motors, 4 wheels with track belts and arm gripper)<br>
 * Arduino Uno R3 board (or any other arduino board)<br>
 * HC05 or HC06 Bluetooth module<br>
@@ -65,6 +65,14 @@ The arduino board receives the command from the bluetooth module and provides th
 ![Circuit diagram](https://cdn.instructables.com/FJ8/67CS/INW1AO9X/FJ867CSINW1AO9X.LARGE.jpg)<br>
 <br>
 A video of the final model - (https://youtu.be/PA6PXERAPHs)<br>
+<br>
+
+**Table1 Information collected from various sources<br>**
+
+|Sl.No|Components used|Mechanism|Links|
+|-----|---------------|---------|-----|
+|1|microcontoller|controlling application|
+
 
  **References**
 ***
