@@ -5,15 +5,15 @@
 
 | Questions such as|This question helps the designer to|
 |-----------------|-----------------------------------|
-|1.What's use of the robot?
-|2.what features are expected?
-|3.How much wait it should lift?
-|3.what should be the size of the robot?
-|4.How should be the robot stationary or movable?
-|5.How to control the robot?
-|6.Does it can be solar equip?
-|7.Does it be a hydraulic?
-
+|1.What's use of the robot?|
+|2.what features are expected?|
+|3.How much wait it should lift?|
+|3.what should be the size of the robot?|
+|4.How should be the robot stationary or movable?|
+|5.How to control the robot?|
+|6.Does it can be solar equip?|
+|7.Does it be a hydraulic?|
+|8.By which part robot picks the object?|
 Obtain the information through the basic survey and customer interaction and arrive at requirements.
 
 | Observation and from lit.survey|Requirements|
@@ -23,3 +23,6 @@ Obtain the information through the basic survey and customer interaction and arr
 |3.Weight of the robot|3-4kg|
 |4.Weight it should lift|200g|
 |5.Controlling the robot|Wireless|
+|6.Robot picks the object by the part|Arm|
+
+
