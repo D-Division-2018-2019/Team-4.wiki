@@ -45,10 +45,14 @@ Priority among various objectives is set through a technique called Pair-wise Co
 |Working efficiency|0|0|0|*****|1|1|
 |Holding capacity|0|0|0|0|*****|0|
 
+Problem statement:
 ### "Design a pick and place robot for cargo warehouse which should be eco-friendly,easy programming and fast average time setup,safe and user friendly and should have high working efficiency and holding capacity".
 
 ### 1.3 Identify Constraints
-* 
+* Robot size must be 20cm*20cm.
+* Its should lift 200g weight.
+* It should be movable.
 
-
+Revised problem statement:
+### "Design a pick and place robot for cargo warehouse which should be eco-friendly,easy programming and fast average time setup,safe and user friendly and should have high working efficiency and holding capacity.Robot must have a size of 20cm*20cm, capable of lifting 200g weight and should be movable". 
 
