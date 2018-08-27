@@ -30,7 +30,7 @@ An increase in output with a pick and place robot system offer long-term savings
 Fig.2[4]<br>
 Video explaining uses of pick and place robot - (https://www.youtube.com/watch?time_continue=148&v=IfojHo9cVOk)]<br>
 <br>
-_**Arduino project**_ - <br>
+_**An Arduino project**_ - <br>
 Pick N Place robot is a basic level robot for beginners and leaders to learn all about the laws & concepts of Physics, Electronics & Mechanics hence it helps one to inherit this knowledge as one is implementing it. It helps you to get a feel of what robotics is all about.<br>
 <br>
 ![model prepared](https://cdn.instructables.com/FSH/TRZR/INUV6HNJ/FSHTRZRINUV6HNJ.LARGE.jpg)
@@ -72,6 +72,20 @@ A video of the final model - (https://youtu.be/PA6PXERAPHs)<br>
 |Sl.No|Components used|Mechanism|Links|
 |-----|---------------|---------|-----|
 |1|microcontoller|controlling application|
+|2|DC Motor|converts electrical to mechanical energy|
+|3|Arduino uno R3 board|
+|4|Bluetooth Module|For controlling|
+|5|Motor Driver|
+|6|Track belts|for movement|
+|7|wheels|
+|8|Arm Gripper|
+|9|plastic base and structure|
+|10|Actuators like servo and stepper motors|
+|11|Controllers|controls the various parts based on sensor feedback| 
+<br>
+<br>
+A simple mechanism of a Pick and Place robot:-<br>
+![mechanism](https://www.elprocus.com/wp-content/uploads/2013/09/A-Simple-Pick-and-Place-Robot.jpg)
 
 
  **References**
