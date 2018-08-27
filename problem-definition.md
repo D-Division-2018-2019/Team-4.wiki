@@ -25,4 +25,5 @@ Obtain the information through the basic survey and customer interaction and arr
 |5.Controlling the robot|Wireless|
 |6.Robot picks the object by the part|Arm|
 
-
+1.1 # Identify clients objectives
+## Step 1: Prepare a list of design objectives
