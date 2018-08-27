@@ -90,7 +90,7 @@ A video of the final model - (https://youtu.be/PA6PXERAPHs)<br>
 A simple mechanism of a Pick and Place robot:-[9]<br>
 (https://www.elprocus.com/wp-content/uploads/2013/09/A-Simple-Pick-and-Place-Robot.jpg)<br>
 
- **References**
+### **References**
 ***
 [1].Robotics online marketing team,(03/13/2018),Pick and Place Robots: What Are They Used For and How Do They Benefit Manufacturers?,https://www.robotics.org/blog-article.cfm/Pick-and-Place-Robots-What-Are-They-Used-For-and-How-Do-They-Benefit-Manufacturers/88<br>
 [2].image-https://www.coolthings.com/wp-content/uploads/2017/04/righthand-robotics-rightpick-robot-arm-1.jpg,<br>website-https://www.coolthings.com/righthand-robotics-rightpick-pick-and-place-robot/<br>
