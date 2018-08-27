@@ -1,1 +1,19 @@
 # Problem Definition
+1. ### Designers: Amrut K, Shashank  , Shivaprasad , Vedanth S
+2. ### Clients:
+3. ### Users:
+|Questions such as|This question helps the designer to|
+|-----------------|-----------------------------------|
+|1.What's use of the robot?
+|2.what features are expected?
+|3.How much wait it should lift?
+|3.what should be the size of the robot?
+|4.How should be the robot stationary or movable?
+|5.How to control the robot?
+|6.Does it can be solar equip?
+|7.Does it be a hydraulic?
+
+Obtain the information through the basic survey and customer interaction and arrive at requirements.
+|Observation and from lit.survey|Requirements|
+|-------------------------------|------------|
+|1.The size of the robot
