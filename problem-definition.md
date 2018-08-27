@@ -2,7 +2,8 @@
 1. ### Designers: Amrut K, Shashank  , Shivaprasad , Vedanth S
 2. ### Clients:
 3. ### Users:
-|Questions such as|This question helps the designer to|
+
+| Questions such as|This question helps the designer to|
 |-----------------|-----------------------------------|
 |1.What's use of the robot?
 |2.what features are expected?
@@ -14,6 +15,11 @@
 |7.Does it be a hydraulic?
 
 Obtain the information through the basic survey and customer interaction and arrive at requirements.
-|Observation and from lit.survey|Requirements|
+
+| Observation and from lit.survey|Requirements|
 |-------------------------------|------------|
-|1.The size of the robot
+|1.Use of robot |Picking the object from one place and placing it in another place|
+|2.Size of the robot|25cm*25cm|
+|3.Weight of the robot|3-4kg|
+|4.Weight it should lift|200g|
+|5.Controlling the robot|Wireless|
