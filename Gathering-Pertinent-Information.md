@@ -87,14 +87,17 @@ A video of the final model - (https://youtu.be/PA6PXERAPHs)<br>
 |11|Controllers|controls the various parts based on sensor feedback| 
 <br>
 <br>
-A simple mechanism of a Pick and Place robot:-<br>
-
-![mechanism](https://www.elprocus.com/wp-content/uploads/2013/09/A-Simple-Pick-and-Place-Robot.jpg)<br>
-Fig.6[9]
+A simple mechanism of a Pick and Place robot:-[9]<br>
+(https://www.elprocus.com/wp-content/uploads/2013/09/A-Simple-Pick-and-Place-Robot.jpg)<br>
 
  **References**
 ***
 [1].Robotics online marketing team,(03/13/2018),Pick and Place Robots: What Are They Used For and How Do They Benefit Manufacturers?,https://www.robotics.org/blog-article.cfm/Pick-and-Place-Robots-What-Are-They-Used-For-and-How-Do-They-Benefit-Manufacturers/88<br>
 [2].image-https://www.coolthings.com/wp-content/uploads/2017/04/righthand-robotics-rightpick-robot-arm-1.jpg,<br>website-https://www.coolthings.com/righthand-robotics-rightpick-pick-and-place-robot/<br>
 [3].https://www.robots.com/applications/pick-and-place<br>
-[4].https://www.engineersgarage.com/sites/default/files/imagecache/Original/wysiwyg_imageupload/28714/O.png
+[4].https://www.engineersgarage.com/sites/default/files/imagecache/Original/wysiwyg_imageupload/28714/O.png<br>
+[5].sameerg,ARDUINO "PICK N PLACE" ANDROID ROBOT,https://www.instructables.com/id/Arduino-Pick-N-Place-Android-Robot/<br>
+[6].https://cdn.instructables.com/FSH/TRZR/INUV6HNJ/FSHTRZRINUV6HNJ.LARGE.jpg<br>
+[7].https://cdn.instructables.com/FL3/5IZG/INXGQ3N3/FL35IZGINXGQ3N3.LARGE.jpg<br>
+[8].https://cdn.instructables.com/FJ8/67CS/INW1AO9X/FJ867CSINW1AO9X.LARGE.jpg<br>
+[9].https://www.elprocus.com/wp-content/uploads/2013/09/A-Simple-Pick-and-Place-Robot.jpg<br>
