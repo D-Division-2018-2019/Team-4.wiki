@@ -16,7 +16,7 @@ There are four main purpose that pick and place are used for -<br>
                  the defective product.<br>
 While pick and place robots are used in number of different ways,the four types of applications listed above are some of the most common in today's manufacturing facilities.[1]<br><br>
 ![Image of pick and place robot](https://www.coolthings.com/wp-content/uploads/2017/04/righthand-robotics-rightpick-robot-arm-1.jpg)<br>
-A pick and place robot[2]<br>
+Fig.1 A pick and place robot[2]<br>
 <br>
 
 Robotic pick and place automation speeds up the process of picking parts up and placing them in new locations, increasing production rates.
@@ -26,9 +26,12 @@ With many end-of-arm-tooling options available, pick and place robots can be cus
 Consistency is also a benefit of using a pick and place system.  The robots can be easily programmed and tooled to provide multiple applications if required.
 
 An increase in output with a pick and place robot system offer long-term savings to companies. With the advancements in technology and affordability of robots, more pick and place robotic cells are being installed for automation applications.[3]<br>
-![existing solutions](https://www.engineersgarage.com/sites/default/files/imagecache/Original/wysiwyg_imageupload/28714/O.png)
+![existing solutions](https://www.engineersgarage.com/sites/default/files/imagecache/Original/wysiwyg_imageupload/28714/O.png)<br>
+Fig.2[4]<br>
+Video explaining uses of pick and place robot - (https://www.youtube.com/watch?time_continue=148&v=IfojHo9cVOk)]
 ## **References**
 ***
 [1].Robotics online marketing team,(03/13/2018),Pick and Place Robots: What Are They Used For and How Do They Benefit Manufacturers?,https://www.robotics.org/blog-article.cfm/Pick-and-Place-Robots-What-Are-They-Used-For-and-How-Do-They-Benefit-Manufacturers/88<br>
 [2].image-https://www.coolthings.com/wp-content/uploads/2017/04/righthand-robotics-rightpick-robot-arm-1.jpg,<br>website-https://www.coolthings.com/righthand-robotics-rightpick-pick-and-place-robot/<br>
 [3].https://www.robots.com/applications/pick-and-place<br>
+[4].https://www.engineersgarage.com/sites/default/files/imagecache/Original/wysiwyg_imageupload/28714/O.png
