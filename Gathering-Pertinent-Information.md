@@ -30,10 +30,11 @@ An increase in output with a pick and place robot system offer long-term savings
 Fig.2[4]<br>
 Video explaining uses of pick and place robot - (https://www.youtube.com/watch?time_continue=148&v=IfojHo9cVOk)]<br>
 <br>
-_**An Arduino project**_ - <br>
+[5]_**An Arduino project**_ - <br>
 Pick N Place robot is a basic level robot for beginners and leaders to learn all about the laws & concepts of Physics, Electronics & Mechanics hence it helps one to inherit this knowledge as one is implementing it. It helps you to get a feel of what robotics is all about.<br>
 <br>
-![model prepared](https://cdn.instructables.com/FSH/TRZR/INUV6HNJ/FSHTRZRINUV6HNJ.LARGE.jpg)
+![model prepared](https://cdn.instructables.com/FSH/TRZR/INUV6HNJ/FSHTRZRINUV6HNJ.LARGE.jpg)<br>
+Fig.3[6]
 * Features:<br>
 
 1. Arduino programming<br>
@@ -58,11 +59,13 @@ Pick N Place robot is a basic level robot for beginners and leaders to learn all
 <br>
 **How It Works**:<br> The robot is connected to the smartphone via bluetooth and takes command from that. Each time when we touch the button on the screen of the phone, robot activates in action.<br>
 <br>
-![working](https://cdn.instructables.com/FL3/5IZG/INXGQ3N3/FL35IZGINXGQ3N3.LARGE.jpg)
+![working](https://cdn.instructables.com/FL3/5IZG/INXGQ3N3/FL35IZGINXGQ3N3.LARGE.jpg)<br>
+Fig.4[7]
 **4.About Circuit Used:**<br>
 <br>
 The arduino board receives the command from the bluetooth module and provides the digital signal to the motor driver IC L293D. Motor driver IC takes signal from the arduino pins and drive the motors by using 12V battery power. Two motors are for grippers and the other two motors are for tracking wheel drivers.<br>
 ![Circuit diagram](https://cdn.instructables.com/FJ8/67CS/INW1AO9X/FJ867CSINW1AO9X.LARGE.jpg)<br>
+Fig.5[8]
 <br>
 A video of the final model - (https://youtu.be/PA6PXERAPHs)<br>
 <br>
@@ -85,8 +88,9 @@ A video of the final model - (https://youtu.be/PA6PXERAPHs)<br>
 <br>
 <br>
 A simple mechanism of a Pick and Place robot:-<br>
-![mechanism](https://www.elprocus.com/wp-content/uploads/2013/09/A-Simple-Pick-and-Place-Robot.jpg)
 
+![mechanism](https://www.elprocus.com/wp-content/uploads/2013/09/A-Simple-Pick-and-Place-Robot.jpg)<br>
+Fig.6[9]
 
  **References**
 ***
