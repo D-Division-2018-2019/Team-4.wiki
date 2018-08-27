@@ -19,7 +19,16 @@ While pick and place robots are used in number of different ways,the four types 
 A pick and place robot[2]<br>
 <br>
 
+Robotic pick and place automation speeds up the process of picking parts up and placing them in new locations, increasing production rates.
+
+With many end-of-arm-tooling options available, pick and place robots can be customized to fit specific production requirements.  Moving large, small, heavy, or hard-to-handle products can be an easy task to automate in the factory line.
+
+Consistency is also a benefit of using a pick and place system.  The robots can be easily programmed and tooled to provide multiple applications if required.
+
+An increase in output with a pick and place robot system offer long-term savings to companies. With the advancements in technology and affordability of robots, more pick and place robotic cells are being installed for automation applications.[3]<br>
+![existing solutions](https://www.engineersgarage.com/sites/default/files/imagecache/Original/wysiwyg_imageupload/28714/O.png)
 ## **References**
 ***
 [1].Robotics online marketing team,(03/13/2018),Pick and Place Robots: What Are They Used For and How Do They Benefit Manufacturers?,https://www.robotics.org/blog-article.cfm/Pick-and-Place-Robots-What-Are-They-Used-For-and-How-Do-They-Benefit-Manufacturers/88<br>
-[2].image-https://www.coolthings.com/wp-content/uploads/2017/04/righthand-robotics-rightpick-robot-arm-1.jpg,<br>website-https://www.coolthings.com/righthand-robotics-rightpick-pick-and-place-robot/
+[2].image-https://www.coolthings.com/wp-content/uploads/2017/04/righthand-robotics-rightpick-robot-arm-1.jpg,<br>website-https://www.coolthings.com/righthand-robotics-rightpick-pick-and-place-robot/<br>
+[3].https://www.robots.com/applications/pick-and-place<br>
