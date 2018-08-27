@@ -28,8 +28,45 @@ Consistency is also a benefit of using a pick and place system.  The robots can 
 An increase in output with a pick and place robot system offer long-term savings to companies. With the advancements in technology and affordability of robots, more pick and place robotic cells are being installed for automation applications.[3]<br>
 ![existing solutions](https://www.engineersgarage.com/sites/default/files/imagecache/Original/wysiwyg_imageupload/28714/O.png)<br>
 Fig.2[4]<br>
-Video explaining uses of pick and place robot - (https://www.youtube.com/watch?time_continue=148&v=IfojHo9cVOk)]
-## **References**
+Video explaining uses of pick and place robot - (https://www.youtube.com/watch?time_continue=148&v=IfojHo9cVOk)]<br>
+<br>
+_**Arduino project**_ - <br>
+Pick N Place robot is a basic level robot for beginners and leaders to learn all about the laws & concepts of Physics, Electronics & Mechanics hence it helps one to inherit this knowledge as one is implementing it. It helps you to get a feel of what robotics is all about.<br>
+<br>
+![model prepared](https://cdn.instructables.com/FSH/TRZR/INUV6HNJ/FSHTRZRINUV6HNJ.LARGE.jpg)
+* Features:<br>
+
+1. Arduino programming<br>
+2. Bluetooth Application based Android smartphone control<br>
+3. Wheel with track belt drive<br>
+4. Pick and place operation by gripper<br>
+5. Easy circuit implementation<br>
+<br>
+**Step 2: Components required** <br>
+* Robotic arm kit(which includes 4 geared motors, 4 wheels with track belts and arm gripper)<br>
+* Arduino Uno R3 board (or any other arduino board)<br>
+* HC05 or HC06 Bluetooth module<br>
+* 2 X L293D motor driver IC<br>
+* 12V Battery and <br>
+* Android Smartphone or Tablet<br>
+* Android App and Arduino code<br>
+<br>
+
+**Step3:Strucuture and Working**<br>
+<br>
+**About Robot body** - <br> The Robotic arm kit is made of two section. The bottom driving unit takes the robot to left, right, forward and backward motion. The top gripper unit is to pick and place any object. The driving unit has two motors and also the gripper unit has two motors. The Robot is strong enough to handle a task like bomb diffusing, transporting, rescue operation etc.<br>
+<br>
+**How It Works**:<br> The robot is connected to the smartphone via bluetooth and takes command from that. Each time when we touch the button on the screen of the phone, robot activates in action.<br>
+<br>
+![working](https://cdn.instructables.com/FL3/5IZG/INXGQ3N3/FL35IZGINXGQ3N3.LARGE.jpg)
+**4.About Circuit Used:**<br>
+<br>
+The arduino board receives the command from the bluetooth module and provides the digital signal to the motor driver IC L293D. Motor driver IC takes signal from the arduino pins and drive the motors by using 12V battery power. Two motors are for grippers and the other two motors are for tracking wheel drivers.<br>
+![Circuit diagram](https://cdn.instructables.com/FJ8/67CS/INW1AO9X/FJ867CSINW1AO9X.LARGE.jpg)<br>
+<br>
+A video of the final model - (https://youtu.be/PA6PXERAPHs)<br>
+
+ **References**
 ***
 [1].Robotics online marketing team,(03/13/2018),Pick and Place Robots: What Are They Used For and How Do They Benefit Manufacturers?,https://www.robotics.org/blog-article.cfm/Pick-and-Place-Robots-What-Are-They-Used-For-and-How-Do-They-Benefit-Manufacturers/88<br>
 [2].image-https://www.coolthings.com/wp-content/uploads/2017/04/righthand-robotics-rightpick-robot-arm-1.jpg,<br>website-https://www.coolthings.com/righthand-robotics-rightpick-pick-and-place-robot/<br>
