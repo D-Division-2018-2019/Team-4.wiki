@@ -38,16 +38,15 @@ Obtain the information through the basic survey and customer interaction and arr
 ### 1.2 Prioritize the identified design objectives
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart(PCC)
 
-|Objectives|Eco-friendly|Easy programming|Safe and user friendly|Working efficiency|Holding capacity|Score|
-|----------|------------|----------------|----------------------|----------------|------------------|-----|
-|Eco-friendly|*****|1|1|1|1|4|
-|Easy programming| 0|*****|1|1|1|3|
-|Safe and user friendly|0|0|*****|1|1|2|
-|Working efficiency|0|0|0|*****|1|1|
-|Holding capacity|0|0|0|0|*****|0|
+|Objectives|Easy programming|Safe and user friendly|Working efficiency|Holding capacity|Score|
+|----------|----------------|----------------------|----------------|------------------|-----|
+|Easy programming|*****|1|1|1|3|
+|Safe and user friendly|0|*****|1|1|2|
+|Working efficiency|0|0|*****|1|1|
+|Holding capacity|0|0|0|*****|0|
 
 Problem statement:
-### "Design a pick and place robot for cargo warehouse which should be eco-friendly,easy programming and fast average time setup,safe and user friendly and should have high working efficiency and holding capacity".
+### "Design a pick and place robot for cargo warehouse which should be easy programming and fast average time setup,safe and user friendly and should have high working efficiency and holding capacity".
 
 ### 1.3 Identify Constraints
 * Robot size must be 20cm*20cm.
@@ -55,10 +54,12 @@ Problem statement:
 * It should be movable.
 
 Revised problem statement:
-### "Design a pick and place robot for cargo warehouse which should be eco-friendly,easy programming and fast average time setup,safe and user friendly and should have high working efficiency function and holding capacity.Robot must have a size of 20cm*20cm, capable of lifting 200g weight and should be movable". 
+### "Design a pick and place robot for cargo warehouse which should be easy programming and fast average time setup,safe and user friendly and should have high working efficiency function and holding capacity.Robot must have a size of 20cm*20cm, capable of lifting 200g weight and should be movable". 
 
 ## 1.4 Establish functions
 * Robot should be able to move a certain distance.
 * It should have a wireless controlling system.
+
+## Revised Problem Statement:"Design a pick and place robot for cargo warehouse which should be easy programming and fast average time setup,safe and user friendly and should have high working efficiency function and holding capacity.Robot must have a size of 20cm*20cm, capable of lifting 200g weight and movable by wireless controlling system".
 
 
