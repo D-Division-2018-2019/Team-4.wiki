@@ -1,7 +1,7 @@
 # Problem Definition
 1. ### Need Statement:"Pick and Place Robot"
 2. ### Designers: Amrut K, Shashank , Shivaprasad , Vedanth S
-3. ### Client:Madhu Asundi
+3. ### Client: Madhu Madam
 4. ### Users:Industrialists
 
 | Questions such as|Answers from the client|This question helps the designer to|
