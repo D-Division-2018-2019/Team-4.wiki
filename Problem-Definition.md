@@ -71,7 +71,7 @@ Priority among various objectives is set through a technique called Pair-wise Co
 ***
 
 ## 1.4 Establish functions
-* It should safely and properly place the objects.
+* It should place the objects safely and properly.
 * It should move around easily to pick and place objects.
 * it should lift standard sized industrial objects.
 
