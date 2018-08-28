@@ -3,7 +3,7 @@
 ***
 In today's world where nothing can be imagined without automation,robots are playing a significant role in making our lives easier.Now considering the topic assigned - Pick and place robots have become common,& rather very important in today's manufacturing environment.These robots are very useful as they quickly and efficiently pick and place the required objects without any delay.
 
-**What are pick and place robots used for?**
+**What are pick and place robots used for?**<br>
 Pick and place robots are used for a wide variety of purposes depending on the product being handled and the manufacturer's need.<br>
 There are four main purpose that pick and place are used for -<br>
 1.**Assembly**: Pick and place robots during assembly process, pick an incoming object from a machine(like conveyor belt)  
