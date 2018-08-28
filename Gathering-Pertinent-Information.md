@@ -88,7 +88,8 @@ A video of the final model - (https://youtu.be/PA6PXERAPHs)<br>
 <br>
 <br>
 An image of simple mechanism of a Pick and Place robot:-[9]<br>
-https://www.elprocus.com/wp-content/uploads/2013/09/A-Simple-Pick-and-Place-Robot.jpg <br>
+
+(https://www.elprocus.com/wp-content/uploads/2013/09/A-Simple-Pick-and-Place-Robot.jpg) <br>
 
 ### **References**
 ***
