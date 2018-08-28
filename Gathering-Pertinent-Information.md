@@ -87,8 +87,8 @@ A video of the final model - (https://youtu.be/PA6PXERAPHs)<br>
 |11|Controllers|controls the various parts based on sensor feedback| 
 <br>
 <br>
-A simple mechanism of a Pick and Place robot:-[9]<br>
-(https://www.elprocus.com/wp-content/uploads/2013/09/A-Simple-Pick-and-Place-Robot.jpg)<br>
+An image of simple mechanism of a Pick and Place robot:-[9]<br>
+https://www.elprocus.com/wp-content/uploads/2013/09/A-Simple-Pick-and-Place-Robot.jpg <br>
 
 ### **References**
 ***
