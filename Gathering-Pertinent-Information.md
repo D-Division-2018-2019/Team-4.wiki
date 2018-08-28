@@ -49,7 +49,7 @@ Video explaining uses of pick and place robot - (https://www.youtube.com/watch?t
 6.- [10]_**DIY of an aurduino robotic arm**_ <br>
 This gives us another solution for making an arduino enabled robotic arm. <br>
 https://circuitdigest.com/microcontroller-projects/diy-arduino-robotic-arm-tutorial <br>
-7.- [11]_**Arduino project - A Voice controlled pick and place robot <br>
+7.- [11]_**Arduino project**_ - A Voice controlled pick and place robot <br>
 A new idea about pick and place robot.<br>
 https://create.arduino.cc/projecthub/sagar-pawar/voice-controlled-pick-and-place-robot-aa9b18?ref=tag&ref_id=robot&offset=133 <br>
 8.- [12]_**An bluetooth controlled pick and place robot**_ <br>
@@ -63,28 +63,22 @@ https://www.linkxpackaging.com/robot-pick-and-place-unloading-system/ <br>
  
 ***
 
-https://www.instructables.com/id/Arduino-Pick-N-Place-Android-Robot/
-
 **Table1 Information collected from various sources<br>**
 
 |Sl.No|Components used|Mechanism|Links|
 |-----|---------------|---------|-----|
-|1|microcontoller|controlling application|
+|1|microcontoller|controlling application|https://www.elprocus.com/pick-n-place-robot/ |
 |2|DC Motor|converts electrical to mechanical energy|
-|3|Arduino uno R3 board|linking various electrical and mechanical system|
-|4|Bluetooth Module|wireless control|
+|3|Arduino uno R3 board|linking various electrical and mechanical system|https://www.instructables.com/id/Arduino-Pick-N-Place-Android-Robot/ |
+|4|Bluetooth Module|wireless control|https://www.instructables.com/id/Arduino-Pick-N-Place-Android-Robot/ |
 |5|Motor Driver|
 |6|Track belts|mobility|
 |7|wheels|For mobility|
-|8|Arm Gripper|
+|8|Arm Gripper|   |https://www.edgefx.in/how-to-make-robotic-arm-along-working/ |
 |9|plastic base and structure|
-|10|Actuators like servo and stepper motors|
+|10|Actuators like servo and stepper motors| |https://www.elprocus.com/pick-n-place-robot/ |
 |11|Controllers|controls the various parts based on sensor feedback| 
 <br>
-<br>
-An image of simple mechanism of a Pick and Place robot:-[9]<br>
-
-(https://www.elprocus.com/wp-content/uploads/2013/09/A-Simple-Pick-and-Place-Robot.jpg) <br>
 
 ### **References**
 ***
