@@ -17,6 +17,8 @@
 |7.How should the robot be - stationary or movable?|movable|Establish functions|
 |8.what type of objects should the robot lift?|small to medium sized industrial objects|
 
+***
+
 Obtain the information through the basic survey and customer interaction and arrive at requirements.
 
 | Observation and from lit.survey|Requirements|
@@ -29,6 +31,8 @@ Obtain the information through the basic survey and customer interaction and arr
 |6.Working system|Mechanical and electrical based|
 |7.Robot picks the object by the part|Arm|
 
+***
+
 ### 1.1 Identify clients objectives
 ## Step 1: Prepare a list of design objectives
 |Sl.No.|Objectives|
@@ -37,6 +41,9 @@ Obtain the information through the basic survey and customer interaction and arr
 |02|Robot must be operable in any kind of environment.|
 |03|Robot must be able to handle the objects safely.|
 |04|Robot should be easily operable and should have fast average time setup|
+
+***
+
 ### 1.2 Prioritize the identified design objectives
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart(PCC)
 
@@ -46,8 +53,12 @@ Priority among various objectives is set through a technique called Pair-wise Co
 |Temperature Resistant|0|*****|0|0|
 |Safety|1|1|*****|2|
 
+***
+
 **Problem statement:**
 ### "Design a pick and place robot for cargo warehouse industrialists which should be easily operable,should have fast average time setup,and user friendly".
+
+***
 
 ### 1.3 Identify Constraints
 * Robot size must be 20cm*20cm.
@@ -56,6 +67,8 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 **Revised problem statement:**
 ### "Design a pick and place robot for cargo warehouse industrialists which should be easily operable,should have fast average time setup,should be user friendly.Robot must have a size of 20cm*20cm, capable of lifting minimum 200g of weight and should have wireless controlling system".
+
+***
 
 ## 1.4 Establish functions
 * It should safely and properly place the objects.
