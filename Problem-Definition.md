@@ -37,7 +37,7 @@ Obtain the information through the basic survey and customer interaction and arr
 |Sl.No.|Objectives|
 |------|----------|
 |01|Robot must be user friendly|
-|02|Robot must be more efficient|
+|02|Robot must be efficient|
 |03|Robot must be able to hold the object finely|
 |04|Robot should be easily operable and should have fast average time setup|
 ### 1.2 Prioritize the identified design objectives
