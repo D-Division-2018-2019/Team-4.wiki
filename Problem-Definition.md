@@ -1,5 +1,5 @@
 # Problem Definition
-1. ### Need Statement:"Pick and Place robot"
+1. ### Need Statement:"Pick and Place Robot"
 2. ### Designers: Amrut K, Shashank  , Shivaprasad , Vedanth S
 3. ### Client:
 4. ### Users:Industrialists
