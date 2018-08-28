@@ -45,6 +45,7 @@ A video displaying the application and use of pick and place robots.<br>
 https://www.youtube.com/watch?v=TOl0ZPexRhI<br>
 4.- [8]_**A DIY project on how to build simple arduino robotic arm**_<br>
 https://www.electronicshub.org/robotic-arm/ <br>
+5.- [9]_**
 
 ***
 
@@ -78,7 +79,7 @@ An image of simple mechanism of a Pick and Place robot:-[9]<br>
 [3].https://www.robots.com/applications/pick-and-place<br>
 [4].https://www.engineersgarage.com/sites/default/files/imagecache/Original/wysiwyg_imageupload/28714/O.png<br>
 [5].sameerg,ARDUINO "PICK N PLACE" ANDROID ROBOT,https://www.instructables.com/id/Arduino-Pick-N-Place-Android-Robot/<br>
-[6].Vasanth Vidyakar,Pick and Place Robot Vehicle,,https://www.skyfilabs.com/project-ideas/pick-and-place-robot-vehicle<br>
+[6].Vasanth Vidyakar,Published on 25 Aug 2018,Pick and Place Robot Vehicle,,https://www.skyfilabs.com/project-ideas/pick-and-place-robot-vehicle<br>
 [7].https://www.youtube.com/watch?v=TOl0ZPexRhI<br>
 [8].anusha,Published on March 11,2017,How To Build A Simple Arduino Robotic ARM [DIY],Published on March 11,2017,https://www.electronicshub.org/robotic-arm/ <br>
 [9].
