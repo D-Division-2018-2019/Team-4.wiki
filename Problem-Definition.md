@@ -11,11 +11,11 @@
 |3.How much wait it should lift?|
 |4.what should be the size of the robot?|
 |                                       |
-|5.How should be the robot stationary or movable?|
-|6.How to control the robot?|Identify Constraints|
-|8.What is the type of working system?|
-|9.How efficient the robot should be?|
+|5.How to control the robot?|Identify Constraints|
+|6.What is the type of working system?|
+|7.How efficient the robot should be?|
 |                                     |
+|8.How should be the robot stationary or movable?|
 |9.How should robot achieve the objective?|
 |10.How fast the robot should be?|Establish Functions|
 |11.what type of objects should the robot lift?|
@@ -29,7 +29,7 @@ Obtain the information through the basic survey and customer interaction and arr
 |3.Weight of the robot|3-4kg|
 |4.Weight it should lift|200g|
 |5.Controlling the robot|Wireless|
-|6.Working system|Mechanics|
+|6.Working system|Mechanics/Kinematics|
 |7.Robot picks the object by the part|Arm|
 
 ### 1.1 Identify clients objectives
