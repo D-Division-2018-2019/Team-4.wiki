@@ -12,7 +12,7 @@
 |4.what should be the size of the robot?|20cm*20cm|
 |                                       |
 |5.How to control the robot?|wireless operation|Identify Constraints|
-|6.What is the max. height upto which the robot can place the objects?|
+|6.What is the max. height upto which the robot can place the objects?|min. 10cm |
 |                                     |
 |7.How should the robot be - stationary or movable?|movable|
 |8.How many objects should the robot pick and place ?|upto 300 object/day|Establish Functions|
