@@ -1,19 +1,24 @@
 # Problem Definition
-1. ### Designers: Amrut K, Shashank  , Shivaprasad , Vedanth S
-2. ### Clients:
-3. ### Users:
+1. ### Need Statement:"Pick and Place robot"
+2. ### Designers: Amrut K, Shashank  , Shivaprasad , Vedanth S
+3. ### Client:Madhu madam
+4. ### Users:Industrialists
 
 | Questions such as|This question helps the designer to|
 |-----------------|-----------------------------------|
 |1.What's use of the robot?|
-|2.what features are expected?|
+|2.what features are expected?|Identify client's objectives|
 |3.How much wait it should lift?|
-|3.what should be the size of the robot?|
-|4.How should be the robot stationary or movable?|
-|5.How to control the robot?|
-|6.Does it can be solar equip?|
-|7.Does it should have a hydraulic working system?|
-|8.By which part robot should pick the object?|
+|4.what should be the size of the robot?|
+|                                       |
+|5.How should be the robot stationary or movable?|
+|6.How to control the robot?|Identify Constraints|
+|8.What is the type of working system?|
+|9.How efficient the robot should be?|
+|                                     |
+|9.How should robot achieve the objective?|
+|10.How fast the robot should be?|Establish Functions|
+|11.what type of objects should the robot lift?|
 
 Obtain the information through the basic survey and customer interaction and arrive at requirements.
 
@@ -31,11 +36,10 @@ Obtain the information through the basic survey and customer interaction and arr
 ## Step 1: Prepare a list of design objectives
 |Sl.No.|Objectives|
 |------|----------|
-|01|Robot must be eco friendly|
-|02|Robot must be safe and user friendly|
-|03|Robot must be more efficient|
-|04|Robot must be able to hold the object finely|
-|05|Robot should consist easy programming and fast average time setup|
+|01|Robot must be safe and user friendly|
+|02|Robot must be more efficient|
+|03|Robot must be able to hold the object finely|
+|04|Robot should consist easy programming and fast average time setup|
 ### 1.2 Prioritize the identified design objectives
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart(PCC)
 
@@ -58,9 +62,9 @@ Revised problem statement:
 ### "Design a pick and place robot for cargo warehouse which should be easy programming and fast average time setup,safe and user friendly and should have high working efficiency function and holding capacity.Robot must have a size of 20cm*20cm, capable of lifting 200g weight and should be movable". 
 
 ## 1.4 Establish functions
-* Robot should be able to move a certain distance.
+* Robot should be mobile not stationary .
 * It should have a wireless controlling system.
 
-## Revised Problem Statement:"Design a pick and place robot for cargo warehouse which should be easy programming and fast average time setup,safe and user friendly and should have high working efficiency function and holding capacity.Robot must have a size of 20cm*20cm, capable of lifting 200g weight and movable by wireless controlling system".
+## Revised Problem Statement:"Design a pick and place robot for cargo warehouse which should be easy programming and fast average time setup,safe and user friendly and should have high working efficiency function and holding capacity.Robot must have a size of 20cm*20cm, capable of lifting minimum 200g of weight and movable by wireless controlling system".
 
 
