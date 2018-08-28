@@ -58,13 +58,13 @@ Priority among various objectives is set through a technique called Pair-wise Co
 * It should be movable.
 
 **Revised problem statement:**
-### "Design a pick and place robot for cargo warehouse industrialists which should be easily operable and fast average time setup,should be user friendly and should have high working efficiency function and holding capacity.Robot must have a size of 20cm*20cm, capable of lifting 200g weight and should be movable". 
+### "Design a pick and place robot for cargo warehouse industrialists which should be easily operable and fast average time setup,should be user friendly and should have high working efficiency function and good holding capacity.Robot must have a size of 20cm*20cm, capable of lifting 200g weight and should be movable". 
 
 ## 1.4 Establish functions
 * Robot should be mobile not stationary .
 * It should have a wireless controlling system.
 * it should lift standard sized industrial objects.
 
-## Revised Problem Statement:"Design a pick and place robot for cargo warehouse industrialists which should be easily operable and fast average time setup,should be user friendly and should have high working efficiency function and holding capacity.Robot must have a size of 20cm*20cm, capable of lifting minimum 200g of weight, movable by wireless controlling system and it should also lift standard small to medium sized industrial objects".
+## Revised Problem Statement:"Design a pick and place robot for cargo warehouse industrialists which should be easily operable and fast average time setup,should be user friendly and should have high working efficiency function and  good holding capacity.Robot must have a size of 20cm*20cm, capable of lifting minimum 200g of weight, movable by wireless controlling system and it should also lift standard small to medium sized industrial objects".
 
 
