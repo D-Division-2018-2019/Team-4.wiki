@@ -52,10 +52,10 @@ Priority among various objectives is set through a technique called Pair-wise Co
 ### 1.3 Identify Constraints
 * Robot size must be 20cm*20cm.
 * Its should lift 200g weight.
-* It should lift and place upto minimum 300 objects per day.
+* It can be operable by wireless system.
 
 **Revised problem statement:**
-### "Design a pick and place robot for cargo warehouse industrialists which should be easily operable,should have fast average time setup,should be user friendly.Robot must have a size of 20cm*20cm, capable of lifting minimum 200g of weight and should lift and place minimum 300 objects per day.". 
+### "Design a pick and place robot for cargo warehouse industrialists which should be easily operable,should have fast average time setup,should be user friendly.Robot must have a size of 20cm*20cm, capable of lifting minimum 200g of weight and should have wireless controlling system".
 
 ## 1.4 Establish functions
 * It should safely and properly place the objects.
