@@ -14,6 +14,7 @@
 |6.Does it can be solar equip?|
 |7.Does it should have a hydraulic working system?|
 |8.By which part robot should pick the object?|
+
 Obtain the information through the basic survey and customer interaction and arrive at requirements.
 
 | Observation and from lit.survey|Requirements|
