@@ -8,15 +8,14 @@
 |------------------|-----------------------|-----------------------------------|
 |1.What is the use of the robot?|Pick and place objects|
 |2.what features are expected?|wireless operable|Identify client's objectives|
-|3.How much weight it should lift?|min.200g|
-|4.what should be the size of the robot?|20cm*20cm|
+|3.what should be the size of the robot?|20cm*20cm|
 |                                       |
-|5.How to control the robot?|wireless operation|Identify Constraints|
-|6.What is the max. height upto which the robot can place the objects?|min. 10cm |
+|4.How to control the robot?|wireless operation|Identify Constraints|
+|5.What is the max. height upto which the robot can place the objects?|min. 10cm |
+|6.How much weight it should lift?|min.200g|
 |                                     |
 |7.How should the robot be - stationary or movable?|movable|
-|8.How many objects should the robot pick and place ?|upto 300 object/day|Establish Functions|
-|9.what type of objects should the robot lift?|small to medium sized industrial objects|
+|8.what type of objects should the robot lift?|small to medium sized industrial objects|
 
 Obtain the information through the basic survey and customer interaction and arrive at requirements.
 
