@@ -55,7 +55,7 @@ Problem statement:
 * It should be movable.
 
 Revised problem statement:
-### "Design a pick and place robot for cargo warehouse which should be eco-friendly,easy programming and fast average time setup,safe and user friendly and should have high working efficie functionsncy and holding capacity.Robot must have a size of 20cm*20cm, capable of lifting 200g weight and should be movable". 
+### "Design a pick and place robot for cargo warehouse which should be eco-friendly,easy programming and fast average time setup,safe and user friendly and should have high working efficiency function and holding capacity.Robot must have a size of 20cm*20cm, capable of lifting 200g weight and should be movable". 
 
 ## 1.4 Establish functions
 * Robot should be able to move a certain distance.
