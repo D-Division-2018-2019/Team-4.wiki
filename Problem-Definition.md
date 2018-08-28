@@ -1,22 +1,22 @@
 # Problem Definition
 1. ### Need Statement:"Pick and Place Robot"
-2. ### Designers: Amrut K, Shashank  , Shivaprasad , Vedanth S
+2. ### Designers: Amrut K, Shashank , Shivaprasad , Vedanth S
 3. ### Client:Madhu Asundi
 4. ### Users:Industrialists
 
-| Questions such as|This question helps the designer to|
-|-----------------|-----------------------------------|
-|1.What is the use of the robot?|
-|2.what features are expected?|Identify client's objectives|
-|3.How much weight it should lift?|
-|4.what should be the size of the robot?|
+| Questions such as|Answers from the client|This question helps the designer to|
+|------------------|-----------------------|-----------------------------------|
+|1.What is the use of the robot?|Pick and place objects|
+|2.what features are expected?|wireless operable|Identify client's objectives|
+|3.How much weight it should lift?|min.200g|
+|4.what should be the size of the robot?|20cm*20cm|
 |                                       |
-|5.How to control the robot?|Identify Constraints|
-|6.What is the max. height upto which the robot can place the objects? |
+|5.How to control the robot?|wireless operation|Identify Constraints|
+|6.What is the max. height upto which the robot can place the objects?|
 |                                     |
-|7.How should the robot be stationary or movable?|
-|8.How many objects should the robot pick and place ?|Establish Functions|
-|9.what type of objects should the robot lift?|
+|7.How should the robot be - stationary or movable?|movable|
+|8.How many objects should the robot pick and place ?|upto 300 object/day|Establish Functions|
+|9.what type of objects should the robot lift?|small to medium sized industrial objects|
 
 Obtain the information through the basic survey and customer interaction and arrive at requirements.
 
@@ -48,7 +48,7 @@ Priority among various objectives is set through a technique called Pair-wise Co
 |Safety|1|1|*****|2|
 
 **Problem statement:**
-### "Design a pick and place robot for cargo warehouse industrialists which should be easily operable and fast average time setup,and user friendly".
+### "Design a pick and place robot for cargo warehouse industrialists which should be easily operable,should have fast average time setup,and user friendly".
 
 ### 1.3 Identify Constraints
 * Robot size must be 20cm*20cm.
@@ -56,13 +56,13 @@ Priority among various objectives is set through a technique called Pair-wise Co
 * It should lift and place upto minimum 300 objects per day.
 
 **Revised problem statement:**
-### "Design a pick and place robot for cargo warehouse industrialists which should be easily operable and fast average time setup,should be user friendly,should safely and properly handle the objects.Robot must have a size of 20cm*20cm, capable of lifting 200g weight and should lift and place minimum 300 objects per day.". 
+### "Design a pick and place robot for cargo warehouse industrialists which should be easily operable,should have fast average time setup,should be user friendly.Robot must have a size of 20cm*20cm, capable of lifting minimum 200g of weight and should lift and place minimum 300 objects per day.". 
 
 ## 1.4 Establish functions
-* It .
-* .
+* It should safely and properly place the objects.
+* It should move around easily to pick and place objects.
 * it should lift standard sized industrial objects.
 
-## Revised Problem Statement:"Design a pick and place robot for cargo warehouse industrialists which should be easily operable and fast average time setup,should be user friendly,should safely and properly place the objects.Robot must have a size of 20cm*20cm, capable of lifting minimum 200g of weight, movable by wireless controlling system and it should also lift standard small to medium sized industrial objects".
+## Revised Problem Statement:"Design a pick and place robot for cargo warehouse industrialists which should be easily operable,should have fast average time setup,should be user friendly,should safely and properly place the objects.Robot must have a size of 20cm*20cm, capable of lifting minimum 200g of weight, movable by wireless controlling system, it should move around easily to pick and place objects and it should also lift standard small to medium sized industrial objects".
 
 
