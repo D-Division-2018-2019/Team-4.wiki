@@ -1,24 +1,22 @@
 # Problem Definition
 1. ### Need Statement:"Pick and Place Robot"
 2. ### Designers: Amrut K, Shashank  , Shivaprasad , Vedanth S
-3. ### Client:
+3. ### Client:Madhu Asundi
 4. ### Users:Industrialists
 
 | Questions such as|This question helps the designer to|
 |-----------------|-----------------------------------|
-|1.What's use of the robot?|
+|1.What is the use of the robot?|
 |2.what features are expected?|Identify client's objectives|
-|3.How much wait it should lift?|
+|3.How much weight it should lift?|
 |4.what should be the size of the robot?|
 |                                       |
 |5.How to control the robot?|Identify Constraints|
-|6.What is the type of working system?|
-|7.How efficient the robot should be?|
+|6.What is the max. height upto which the robot can place the objects? |
 |                                     |
-|8.How should be the robot stationary or movable?|
-|9.How should robot achieve the objective?|
-|10.How fast the robot should be?|Establish Functions|
-|11.what type of objects should the robot lift?|
+|7.How should the robot be stationary or movable?|
+|8.How many objects should the robot pick and place ?|Establish Functions|
+|9.what type of objects should the robot lift?|
 
 Obtain the information through the basic survey and customer interaction and arrive at requirements.
 
@@ -37,34 +35,34 @@ Obtain the information through the basic survey and customer interaction and arr
 |Sl.No.|Objectives|
 |------|----------|
 |01|Robot must be user friendly|
-|02|Robot must be efficient|
-|03|Robot must be able to hold the object finely|
+|02|Robot must be operable in any kind of environment.|
+|03|Robot must be able to handle the objects safely.|
 |04|Robot should be easily operable and should have fast average time setup|
 ### 1.2 Prioritize the identified design objectives
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart(PCC)
 
-|Objectives|User friendly|Working efficiency|Holding capacity|Score|
+|Objectives|User friendly|Temperature Resistant|Safety|Score|
 |----------|----------------------|----------------|------------------|-----|
-|User friendly|*****|1|1|2|
-|Working efficiency|0|*****|1|1|
-|Holding capacity|0|0|*****|0|
+|User friendly|*****|1|0|1|
+|Temperature Resistant|0|*****|0|0|
+|Safety|1|1|*****|2|
 
 **Problem statement:**
-### "Design a pick and place robot for cargo warehouse industrialists which should be easily operable and fast average time setup,safe and user friendly and should have high working efficiency and holding capacity".
+### "Design a pick and place robot for cargo warehouse industrialists which should be easily operable and fast average time setup,and user friendly".
 
 ### 1.3 Identify Constraints
 * Robot size must be 20cm*20cm.
 * Its should lift 200g weight.
-* It should be movable.
+* It should lift and place upto minimum 300 objects per day.
 
 **Revised problem statement:**
-### "Design a pick and place robot for cargo warehouse industrialists which should be easily operable and fast average time setup,should be user friendly and should have high working efficiency function and good holding capacity.Robot must have a size of 20cm*20cm, capable of lifting 200g weight and should be movable". 
+### "Design a pick and place robot for cargo warehouse industrialists which should be easily operable and fast average time setup,should be user friendly,should safely and properly handle the objects.Robot must have a size of 20cm*20cm, capable of lifting 200g weight and should lift and place minimum 300 objects per day.". 
 
 ## 1.4 Establish functions
-* Robot should be mobile not stationary .
-* It should have a wireless controlling system.
+* It .
+* .
 * it should lift standard sized industrial objects.
 
-## Revised Problem Statement:"Design a pick and place robot for cargo warehouse industrialists which should be easily operable and fast average time setup,should be user friendly and should have high working efficiency function and  good holding capacity.Robot must have a size of 20cm*20cm, capable of lifting minimum 200g of weight, movable by wireless controlling system and it should also lift standard small to medium sized industrial objects".
+## Revised Problem Statement:"Design a pick and place robot for cargo warehouse industrialists which should be easily operable and fast average time setup,should be user friendly,should safely and properly place the objects.Robot must have a size of 20cm*20cm, capable of lifting minimum 200g of weight, movable by wireless controlling system and it should also lift standard small to medium sized industrial objects".
 
 
