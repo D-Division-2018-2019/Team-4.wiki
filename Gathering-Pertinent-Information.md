@@ -76,8 +76,8 @@ A video of the final model - (https://youtu.be/PA6PXERAPHs)<br>
 |-----|---------------|---------|-----|
 |1|microcontoller|controlling application|
 |2|DC Motor|converts electrical to mechanical energy|
-|3|Arduino uno R3 board|
-|4|Bluetooth Module|For controlling|
+|3|Arduino uno R3 board|for controlling various electrical and mechanical system|
+|4|Bluetooth Module|For wireless control|
 |5|Motor Driver|
 |6|Track belts|for movement|
 |7|wheels|
