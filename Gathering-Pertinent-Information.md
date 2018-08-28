@@ -30,45 +30,21 @@ An increase in output with a pick and place robot system offer long-term savings
 Fig.2[4]<br>
 Video explaining uses of pick and place robot - (https://www.youtube.com/watch?time_continue=148&v=IfojHo9cVOk)]<br>
 <br>
-[5]_**An Arduino project**_ - <br>
-Pick N Place robot is a basic level robot for beginners and leaders to learn all about the laws & concepts of Physics, Electronics & Mechanics hence it helps one to inherit this knowledge as one is implementing it. It helps you to get a feel of what robotics is all about.<br>
-<br>
-![model prepared](https://cdn.instructables.com/FSH/TRZR/INUV6HNJ/FSHTRZRINUV6HNJ.LARGE.jpg)<br>
-Fig.3[6]
-* Features:<br>
+### **Projects of Pick and place robot :-**<br>
 
-1. Arduino programming<br>
-2. Bluetooth Application based Android smartphone control<br>
-3. Wheel with track belt drive<br>
-4. Pick and place operation by gripper<br>
-5. Easy circuit implementation<br>
-<br>
-* Step 2:Components required<br>
-* Robotic arm kit(which includes 4 geared motors, 4 wheels with track belts and arm gripper)<br>
-* Arduino Uno R3 board (or any other arduino board)<br>
-* HC05 or HC06 Bluetooth module<br>
-* 2 X L293D motor driver IC<br>
-* 12V Battery and <br>
-* Android Smartphone or Tablet<br>
-* Android App and Arduino code<br>
-<br>
+***
 
-**Step3:Strucuture and Working**<br>
-<br>
-**About Robot body** - <br> The Robotic arm kit is made of two section. The bottom driving unit takes the robot to left, right, forward and backward motion. The top gripper unit is to pick and place any object. The driving unit has two motors and also the gripper unit has two motors. The Robot is strong enough to handle a task like bomb diffusing, transporting, rescue operation etc.<br>
-<br>
-**How It Works**:<br> The robot is connected to the smartphone via bluetooth and takes command from that. Each time when we touch the button on the screen of the phone, robot activates in action.<br>
-<br>
-![working](https://cdn.instructables.com/FL3/5IZG/INXGQ3N3/FL35IZGINXGQ3N3.LARGE.jpg)<br>
-Fig.4[7]
-**4.About Circuit Used:**<br>
-<br>
-The arduino board receives the command from the bluetooth module and provides the digital signal to the motor driver IC L293D. Motor driver IC takes signal from the arduino pins and drive the motors by using 12V battery power. Two motors are for grippers and the other two motors are for tracking wheel drivers.<br>
-![Circuit diagram](https://cdn.instructables.com/FJ8/67CS/INW1AO9X/FJ867CSINW1AO9X.LARGE.jpg)<br>
-Fig.5[8]
-<br>
-A video of the final model - (https://youtu.be/PA6PXERAPHs)<br>
-<br>
+1.- [5]_**An Arduino project**_ - <br>
+This project helps us to get a basic idea about pick and place robot and the various components involved in it.<br>
+https://www.instructables.com/id/Arduino-Pick-N-Place-Android-Robot/ <br>
+2.- [6]_**A pick and place robot vehicle**_ - <br>
+This project gives us idea about the working of pick and place robot and the software needed for configuring the robot.<br>
+https://www.skyfilabs.com/project-ideas/pick-and-place-robot-vehicle <br>
+3.- [7]
+
+***
+
+https://www.instructables.com/id/Arduino-Pick-N-Place-Android-Robot/
 
 **Table1 Information collected from various sources<br>**
 
@@ -98,7 +74,5 @@ An image of simple mechanism of a Pick and Place robot:-[9]<br>
 [3].https://www.robots.com/applications/pick-and-place<br>
 [4].https://www.engineersgarage.com/sites/default/files/imagecache/Original/wysiwyg_imageupload/28714/O.png<br>
 [5].sameerg,ARDUINO "PICK N PLACE" ANDROID ROBOT,https://www.instructables.com/id/Arduino-Pick-N-Place-Android-Robot/<br>
-[6].https://cdn.instructables.com/FSH/TRZR/INUV6HNJ/FSHTRZRINUV6HNJ.LARGE.jpg<br>
-[7].https://cdn.instructables.com/FL3/5IZG/INXGQ3N3/FL35IZGINXGQ3N3.LARGE.jpg<br>
-[8].https://cdn.instructables.com/FJ8/67CS/INW1AO9X/FJ867CSINW1AO9X.LARGE.jpg<br>
+[6].Vasanth Vidyakar,Pick and Place Robot Vehicle,Published on 25 Aug 2018,https://www.skyfilabs.com/project-ideas/pick-and-place-robot-vehicle<br>
 [9].https://www.elprocus.com/wp-content/uploads/2013/09/A-Simple-Pick-and-Place-Robot.jpg<br>
