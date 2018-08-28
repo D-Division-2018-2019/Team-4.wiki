@@ -29,7 +29,7 @@ Obtain the information through the basic survey and customer interaction and arr
 |3.Weight of the robot|3-4kg|
 |4.Weight it should lift|200g|
 |5.Controlling the robot|Wireless|
-|6.Working system|Mechanics/Kinematics|
+|6.Working system|Mechanical and electrical based|
 |7.Robot picks the object by the part|Arm|
 
 ### 1.1 Identify clients objectives
