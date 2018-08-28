@@ -14,7 +14,7 @@
 |5.What is the max. height upto which the robot can place the objects?|min. 10cm |
 |6.How much weight it should lift?|min.200g|
 |                                     |
-|7.How should the robot be - stationary or movable?|movable|
+|7.How should the robot be - stationary or movable?|movable|Establish functions|
 |8.what type of objects should the robot lift?|small to medium sized industrial objects|
 
 Obtain the information through the basic survey and customer interaction and arrive at requirements.
