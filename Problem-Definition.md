@@ -1,20 +1,21 @@
 # Problem Definition
 1. ### Need Statement:"Pick and Place Robot"
 2. ### Designers: Amrut K, Shashank , Shivaprasad , Vedanth S
-3. ### Client: Madhu Madam
+3. ### Client: Madhu Asundi
 4. ### Users:Industrialists
 
 | Questions such as|Answers from the client|This question helps the designer to|
 |------------------|-----------------------|-----------------------------------|
 |1.What is the use of the robot?|Pick and place objects|
-|2.what features are expected?|wireless operable|Identify client's objectives|
+|2.what features are expected?|LED Indication|Identify client's objectives|
 |3.what should be the size of the robot?|20cm*20cm|
 |                                       |
 |4.How to control the robot?|wireless operation|Identify Constraints|
+|5.How much weight it should lift?|20g-50g|
 |5.What is the max. height upto which the robot can place the objects?|min. 10cm |
 |6.How much weight it should lift?|min.200g|
 |                                     |
-|7.How should the robot be - stationary or movable?|movable|Establish functions|
+|7.How should the robot be - stationary or movable?|Stationary|Establish functions|
 |8.what type of objects should the robot lift?|small to medium sized industrial objects|
 
 ***
@@ -25,11 +26,9 @@ Obtain the information through the basic survey and customer interaction and arr
 |-------------------------------|------------|
 |1.Use of robot |Picking the object from one place and placing it in another place|
 |2.Size of the robot|25cm*25cm|
-|3.Weight of the robot|3-4kg|
-|4.Weight it should lift|200g|
-|5.Controlling the robot|Wireless|
-|6.Working system|Mechanical and electrical based|
-|7.Robot picks the object by the part|Arm|
+|3.Weight of the robot|2kg|
+|4.Robot picks the object from|Conveyor belt|
+|5.Robot places the object in|Respective bins|
 
 ***
 
