@@ -11,9 +11,8 @@
 |3.what should be the size of the robot?|20cm*20cm|
 |                                       |
 |4.How to control the robot?|wireless operation|Identify Constraints|
-|5.How much weight it should lift?|20g-50g|
 |5.What is the max. height upto which the robot can place the objects?|min. 10cm |
-|6.How much weight it should lift?|min.200g|
+|6.How much weight it should lift?|20g-50g|
 |                                     |
 |7.How should the robot be - stationary or movable?|Stationary|Establish functions|
 |8.what type of objects should the robot lift?|small to medium sized industrial objects|
@@ -61,7 +60,7 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 ### 1.3 Identify Constraints
 * Robot size must be 20cm*20cm.
-* Its should lift 200g weight.
+* Its should lift 20g-50g weight.
 * It can be operable by wireless system.
 
 **Revised problem statement:**
