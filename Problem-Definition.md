@@ -75,4 +75,9 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 ## Revised Problem Statement:"Design a pick and place robot for cargo warehouse industrialists which should be easily operable,should have fast average time setup,should be user friendly,should safely and properly place the objects.Robot must have a size of 20cm*20cm, capable of lifting minimum 200g of weight, movable by wireless controlling system, it should move around easily to pick and place objects and it should also lift standard small to medium sized industrial objects".
 
+|sl.no|function|mean1|mean2|mean3|
+|--=--|--------|-----|-----|-----|
+|1    |start the robot|through remote|through bluetooth|    |
+|2   |run the robot |through remote control|through bluetooth control|through programming|
+|3   |stop(switch off the robot)|through remote control|disconnecting the bluetooth|        |
 
