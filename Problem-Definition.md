@@ -38,7 +38,7 @@ Obtain the information through the basic survey and customer interaction and arr
 |01|Robot must be user friendly|
 |02|Robot must be operable in any kind of environment.|
 |03|Robot must be able to handle the objects safely.|
-|04|Robot should be easily operable and should have fast average time setup|
+|04|Robot should be easily operable and should have fast average time setup.|
 
 ***
 
@@ -64,7 +64,7 @@ Priority among various objectives is set through a technique called Pair-wise Co
 * It can be operable by wireless system.
 
 **Revised problem statement:**
-### "Design a pick and place robot for cargo warehouse industrialists which should be easily operable,should have fast average time setup,should be user friendly.Robot must have a size of 20cm*20cm, capable of lifting minimum 200g of weight and should have wireless controlling system".
+### "Design a pick and place robot for cargo warehouse industrialists which should be easily operable,should have fast average time setup,should be user friendly.Robot must have a size of 20cm*20cm, capable of lifting 20-50g of weight and should be have wireless controlling system."
 
 ***
 
@@ -73,7 +73,7 @@ Priority among various objectives is set through a technique called Pair-wise Co
 * It should move around easily to pick and place objects.
 * it should lift standard sized industrial objects.
 
-## Revised Problem Statement:"Design a pick and place robot for cargo warehouse industrialists which should be easily operable,should have fast average time setup,should be user friendly,should safely and properly place the objects.Robot must have a size of 20cm*20cm, capable of lifting minimum 200g of weight, movable by wireless controlling system, it should move around easily to pick and place objects and it should also lift standard small to medium sized industrial objects".
+### Revised Problem Statement:"Design a pick and place robot for cargo warehouse industrialists which should be easily operable,should have fast average time setup,should be user friendly,should safely and properly place the objects.Robot must have a size of 20cm*20cm, capable of lifting 20-50g of weight, movable by wireless controlling system, it should move  easily to pick and place objects and it should also lift standard small to medium sized industrial objects".
 
 |sl.no|function|mean1|mean2|mean3|
 |-----|--------|-----|-----|-----|
