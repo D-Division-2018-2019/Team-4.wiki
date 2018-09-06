@@ -96,3 +96,4 @@ https://www.linkxpackaging.com/robot-pick-and-place-unloading-system/ <br>
 [12].svsembedded,Published on Jan 13,2015,https://www.youtube.com/watch?v=t11rLHM9bnM <br>
 [13].palmisano,Published on Dec 26, 2012,https://www.youtube.com/watch?v=YaVlJA9d9tc <br>
 [14].Linx Packaging Systems,https://www.linkxpackaging.com/robot-pick-and-place-unloading-system/ <br>
+![Robotic arm](http://www.edgefx.in/wp-content/uploads/2014/12/Robotic-Arm.jpg)
