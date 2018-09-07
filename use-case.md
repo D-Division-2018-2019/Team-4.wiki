@@ -1,6 +1,13 @@
 # **Use Case Diagram**
 
-![screenshot 8](https://user-images.githubusercontent.com/42489856/45201899-af415b00-b294-11e8-932a-098ab9ca903a.png)
+![screenshot 8](https://user-images.githubusercontent.com/42489856/45201899-af415b00-b294-11e8-932a-098ab9ca903a.png)<br>
+
+## **Black Box**
+
+
+![screenshot 12](https://user-images.githubusercontent.com/42489856/45203775-caaf6480-b29a-11e8-80a1-42f295493faa.png)
+ 
+
 
 
 
