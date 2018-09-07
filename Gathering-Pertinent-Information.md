@@ -33,20 +33,23 @@ Fig.2[4]<br>
 
 ***
 
-1.- [5]_**An Arduino project**_ - <br>
-This project helps us to get a basic idea about pick and place robot and the various components involved in it.<br>
-https://www.instructables.com/id/Arduino-Pick-N-Place-Android-Robot/ <br>
-2.- [6]_**A pick and place robot vehicle**_ - <br>
-This project gives us idea about the working of pick and place robot and the software needed for configuring the robot.<br>
-https://www.skyfilabs.com/project-ideas/pick-and-place-robot-vehicle <br>
-3.- [7]_**A pick and place system**_<br>
-A video displaying the application and use of pick and place robots.<br>
-https://www.youtube.com/watch?v=TOl0ZPexRhI<br>
-4.- [8]_**A DIY project on how to build simple arduino robotic arm**_<br>
-https://www.electronicshub.org/robotic-arm/ <br>
-5.- [9]_**Importance and uses of Pick and place robots**_
-Video explaining uses of pick and place robot - (https://www.youtube.com/watch?time_continue=148&v=IfojHo9cVOk)<br>
+1.-_**An Arduino project**_ - <br>
+Principle - The Robotic arm kit is made of two section. The bottom driving unit takes the robot to left, right, forward and backward motion. The top gripper unit is to pick and place any object. The driving unit has two motors and also the gripper unit has two motors.The robot is connected to the smartphone via bluetooth and takes command from that. Each time when we touch the button on the screen of the phone, robot activates in action.<br>
+https://www.instructables.com/id/Arduino-Pick-N-Place-Android-Robot/  [5]<br>
+2.-_**A pick and place robot vehicle**_ - <br>
+Principle -This project gives us idea about the working of pick and place robot and the software needed for configuring the robot.The robot will have an arm integrated with it and actuation of robotic arm is done with help of DC motors.<br>
+https://www.skyfilabs.com/project-ideas/pick-and-place-robot-vehicle [6] <br>
+3.-_**A pick and place system**_<br>
+A video displaying the application and use of pick and place robots. <br>
+Principle -A pick and place system is used with the help of a robotic arm which places the required object. 
+https://www.youtube.com/watch?v=TOl0ZPexRhI [7]<br>
+4.-_**A DIY project on how to build simple arduino robotic arm**_<br>
+Principle -In this project, we have built a simple Robotic Arm, which is fully automated to do certain tasks. A microcontroller ,arduino uno ,and servo motors have been integrated used to make the robotic arm.
+https://www.electronicshub.org/robotic-arm/ [8]<br>
+5.-_**Importance and uses of Pick and place robots**_ <br>
+Video explaining uses of pick and place robot - (https://www.youtube.com/watch?time_continue=148&v=IfojHo9cVOk) [9]<br>
 6.- [10]_**DIY of an aurduino robotic arm**_ <br>
+Pinciple -
 This gives us another solution for making an arduino enabled robotic arm. <br>
 https://circuitdigest.com/microcontroller-projects/diy-arduino-robotic-arm-tutorial <br>
 7.- [11]_**Arduino project**_ - A Voice controlled pick and place robot <br>
