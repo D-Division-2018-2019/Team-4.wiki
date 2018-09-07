@@ -74,7 +74,9 @@ Priority among various objectives is set through a technique called Pair-wise Co
 * it should lift standard sized industrial objects.
 
 ### Revised Problem Statement:"Design a pick and place robot for cargo warehouse industrialists which should be easily operable,should have fast average time setup,should be user friendly,should safely and properly place the objects.Robot must have a size of 20cm*20cm, capable of lifting 20-50g of weight, movable by wireless controlling system, it should move  easily to pick and place objects and it should also lift standard small to medium sized industrial objects".
-Morphological chart
+
+## Morphological chart
+
 |sl.no|function|mean1|mean2|mean3|
 |-----|--------|-----|-----|-----|
 |1    |start the robot|through remote|through buttons/switch|through auto timmer|
@@ -88,6 +90,7 @@ Morphological chart
 |2.Control commands|2.Robot works as directed|
 
 Task associated with each function
+
 |sl. no|Function 1|function 2|
 |------|----------|----------|
 |1.|Reading the given command|Reading the given command|
