@@ -37,4 +37,26 @@
 ### Functions of the system:
 1. Picking and Placing the objects through conveyor belt
 
+## Morphological chart
+
+|sl.no|function|mean1|mean2|mean3|
+|-----|--------|-----|-----|-----|
+|1    |start the robot|through remote|through buttons/switch|through auto timmer|
+|2   |picking and placing the objects |through arm like structures|through  grippers|lifting stands hook stuctures|
+|3   |controls|through remote control|through joystick|through digital control like(bluetooth)|
+|4   |movement|motor     |      |       |
+
+|Inputs|outputs|
+|------|-------|
+|1.power supply|1.robot ready to operate|
+|2.Control commands|2.Robot works as directed|
+
+Task associated with each function
+
+|sl. no|Function 1|function 2|
+|------|----------|----------|
+|1.|Reading the given command|Reading the given command|
+|2.|Moving to required area|Pick and placing objects as directed|
+
+
 
