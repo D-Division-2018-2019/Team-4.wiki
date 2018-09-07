@@ -40,8 +40,8 @@ https://www.instructables.com/id/Arduino-Pick-N-Place-Android-Robot/  [5]<br>
 Principle -This project gives us idea about the working of pick and place robot and the software needed for configuring the robot.The robot will have an arm integrated with it and actuation of robotic arm is done with help of DC motors.<br>
 https://www.skyfilabs.com/project-ideas/pick-and-place-robot-vehicle [6] <br>
 3.-_**A pick and place system**_<br>
+Principle -A pick and place system is used with the help of a robotic arm which places the required object. <br>
 A video displaying the application and use of pick and place robots. <br>
-Principle -A pick and place system is used with the help of a robotic arm which places the required object. 
 https://www.youtube.com/watch?v=TOl0ZPexRhI [7]<br>
 4.-_**A DIY project on how to build simple arduino robotic arm**_<br>
 Principle -In this project, we have built a simple Robotic Arm, which is fully automated to do certain tasks. A microcontroller ,arduino uno ,and servo motors have been integrated used to make the robotic arm.
@@ -78,7 +78,7 @@ https://www.linkxpackaging.com/robot-pick-and-place-unloading-system/ <br>
 |5|Motor Driver|
 |6|Track belts|mobility|
 |7|wheels|For mobility|
-|8|Arm Gripper|   |https://www.edgefx.in/how-to-make-robotic-arm-along-working/ |
+|8|Arm Gripper| | |https://www.edgefx.in/how-to-make-robotic-arm-along-working/ |
 |9|plastic base and structure|
 |10|Actuators like servo and stepper motors| |https://www.elprocus.com/pick-n-place-robot/ |
 |11|Controllers|controls the various parts based on sensor feedback| 
