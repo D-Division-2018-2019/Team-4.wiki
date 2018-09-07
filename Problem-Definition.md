@@ -75,6 +75,6 @@ Priority among various objectives is set through a technique called Pair-wise Co
 * It should lift standard sized industrial objects.
 * It should indicate the completion of work through LED.
 
-### Revised Problem Statement:"Design a pick and place robot for cargo warehouse industrialists which should safely and properly place the objects,should be easily operable,should have fast average time setup,& should be user friendly.Robot must have a size of 20cm*20cm, capable of lifting 20-50g of weight,different shapes of objects like cubical,cylindrical, spherical,and movable by wireless controlling system, it should move easily to handle the objects and it should also lift standard small to medium sized industrial objects".
+### Revised Problem Statement:"Design a pick and place robot for cargo warehouse industrialists which should safely and properly place the objects, should be easily operable, should have fast average time setup & should be user friendly. Robot must have a size of 20cm*20cm, capable of lifting 20-50g of weight, different shapes of objects like cubical,cylindrical, spherical and movable by wireless controlling system, it should move easily to handle the objects, it should also lift standard small to medium sized industrial objects and be able to indicate through LED".
 
 
