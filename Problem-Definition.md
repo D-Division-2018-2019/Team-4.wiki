@@ -80,5 +80,5 @@ Priority among various objectives is set through a technique called Pair-wise Co
 |1    |start the robot|through remote|through buttons/switch|through auto timmer|
 |2   |picking and placing the objects |through arm like structures|through  grippers|lifting stands hook stuctures|
 |3   |controls|through remote control|through joystick|through digital control like(bluetooth)|
-|4   |motors|     |      |       |
+|4   |movement|motor     |      |       |
 
