@@ -15,5 +15,15 @@
 
 |User|System|
 |----|------|
-|Moving the 
+|Moving the robot towards the object|Move as the instructions given|
+|Picking the object through remote control| Pick as the instructions given|
+|Moving the robot towards the required area|Move as the instructions given while holding the object|
+|Placing the object|Place the object in required area|
+
+##2.Turning off the robot
+|User|System|
+|----|------|
+|Switching OFF the power button|Stop taking power supply|
+|                              |Indicates by turning off the LED|
+
 
