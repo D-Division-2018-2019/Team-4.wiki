@@ -9,10 +9,10 @@
 |1.What is the use of the robot?|Pick and place objects|
 |2.what features are expected?|LED Indication|Identify client's objectives|
 |3.what should be the size of the robot?|20cm*20cm|
+|4.How to control the robot?|wireless operation|
 |                                       |
-|4.How to control the robot?|wireless operation|Identify Constraints|
 |5.What is the max. height upto which the robot can place the objects?|min. 10cm |
-|6.How much weight it should lift?|20g-50g|
+|6.How much weight it should lift?|20g-50g|Identify Constraints|
 |7.what is the shape of the objects it should lift ?|cubical,cylindrical,spherical,triangle|
 |                                     |
 |8.How should the robot be - stationary or movable?|Stationary|Establish functions|
@@ -24,7 +24,7 @@ Obtain the information through the basic survey and customer interaction and arr
 
 | Observation and from lit.survey|Requirements|
 |-------------------------------|------------|
-|1.Use of robot |Picking the object from one place and placing it in another place|
+|1.Use of robot |Picking the object different shapes from one place and placing it on another required place|
 |2.Size of the basic structure|25cm*25cm-For giving proper basic structure for picking and placing the objects.|
 |3.Weight of the robot|2kg-For proper stability to pick and place the objects of required weight.|
 |4.Robot picks the object from|Conveyor belt|
@@ -55,7 +55,7 @@ Priority among various objectives is set through a technique called Pair-wise Co
 ***
 
 **Problem statement:**
-### "Design a pick and place robot for cargo warehouse industrialists which should be easily operable,should have fast average time setup,and user friendly".
+### "Design a pick and place robot for cargo warehouse industrialists which should be safe,easily operable,should have fast average time setup,and user friendly".
 
 ***
 
@@ -65,14 +65,15 @@ Priority among various objectives is set through a technique called Pair-wise Co
 * It should handle different shapes of objects-cubical,cylindrical,spherical. 
 
 **Revised problem statement:**
-### "Design a pick and place robot for cargo warehouse industrialists which should be easily operable,should have fast average time setup,should be user friendly.Robot must have a size of 20cm*20cm, capable of lifting 20-50g weight,different shapes of objects like cubical,cylindrical,spherical."
+### "Design a pick and place robot for cargo warehouse industrialists which should be safe, easily operable,should have fast average time setup,should be user friendly.Robot must have a size of 20cm*20cm, capable of lifting 20-50g weight,different shapes of objects like cubical,cylindrical,spherical."
 
 ***
 
 ## 1.4 Establish functions
 * It should pick the objects.
 * It should move around easily to handle objects.
-* it should lift standard sized industrial objects.
+* It should lift standard sized industrial objects.
+* It should indicate the completion of work through LED.
 
 ### Revised Problem Statement:"Design a pick and place robot for cargo warehouse industrialists which should safely and properly place the objects,should be easily operable,should have fast average time setup,& should be user friendly.Robot must have a size of 20cm*20cm, capable of lifting 20-50g of weight,different shapes of objects like cubical,cylindrical, spherical,and movable by wireless controlling system, it should move easily to handle the objects and it should also lift standard small to medium sized industrial objects".
 
