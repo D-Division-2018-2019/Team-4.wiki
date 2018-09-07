@@ -1,11 +1,12 @@
 |Inputs|outputs|
 |------|-------|
-|1.power supply|1.robot ready to operate|
+|1.Power supply|1.Robot ready to operate|
 |2.Control commands|2.Robot works as directed|
 
 
 
 ## **Black Box**
+![screenshot 13](https://user-images.githubusercontent.com/42519447/45232531-5eaa1c00-b2ed-11e8-9d43-6faf4ecba514.png)
 
 
 
@@ -14,7 +15,7 @@
 
 Task associated with each function
 
-|sl. no|Function 1|function 2|
+|Sl. no|Function 1|Function 2|
 |------|----------|----------|
 |1.|Reading the given command|Reading the given command|
 |2.|Moving to required area|Pick and placing objects as directed|
@@ -22,12 +23,12 @@ Task associated with each function
 
 ## Morphological chart
 
-|sl.no|function|mean1|mean2|mean3|
-|-----|--------|-----|-----|-----|
-|1    |start the robot|through remote|through buttons/switch|through auto timmer|
-|2   |picking and placing the objects |through arm like structures|through  grippers|lifting stands hook stuctures|
-|3   |controls|through remote control|through joystick|through digital control like(bluetooth)|
-|4   |movement|motor     |      |       |
+|Sl.no|Function|Mean 1|Mean 2|Mean 3|Mean 4|
+|-----|--------|-----|-----|-----|-------|
+|1    |Switch ON or OFF the robot|Remote|Buttons/switch|Auto timer||
+|2   |Picking and placing the objects |Arm like structures|Grippers|Lifting plates/stands|Hook stuctures|
+|3   |Controls|Remote control|Joystick|Digital control(bluetooth)|Voice detection|
+|4   |Movement|Wheel|Conveyor belt|       |
  
 
 
@@ -49,7 +50,7 @@ Task associated with each function
 |User|System|
 |----|------|
 |Switching ON the power button|* Take power supply from the source|
-|                             |*indication through LED|
+|                             |* Indication through LED|
 
 ## 2. Picking and placing the robot
 
