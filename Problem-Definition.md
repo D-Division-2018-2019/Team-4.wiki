@@ -13,9 +13,10 @@
 |4.How to control the robot?|wireless operation|Identify Constraints|
 |5.What is the max. height upto which the robot can place the objects?|min. 10cm |
 |6.How much weight it should lift?|20g-50g|
+|7.what is the shape of the objects it should lift ?|cubical,cylindrical,spherical,triangle|
 |                                     |
-|7.How should the robot be - stationary or movable?|Stationary|Establish functions|
-|8.what type of objects should the robot lift?|small to medium sized industrial objects|
+|8.How should the robot be - stationary or movable?|Stationary|Establish functions|
+|9.what type of objects should the robot lift?|small to medium sized industrial objects|
 
 ***
 
@@ -24,8 +25,8 @@ Obtain the information through the basic survey and customer interaction and arr
 | Observation and from lit.survey|Requirements|
 |-------------------------------|------------|
 |1.Use of robot |Picking the object from one place and placing it in another place|
-|2.Size of the robot|25cm*25cm|
-|3.Weight of the robot|2kg|
+|2.Size of the basic structure|25cm*25cm-For giving proper basic structure for picking and placing the objects.|
+|3.Weight of the robot|2kg-For proper stability to pick and place the objects of required weight.|
 |4.Robot picks the object from|Conveyor belt|
 |5.Robot places the object in|Respective bins|
 
@@ -62,17 +63,18 @@ Priority among various objectives is set through a technique called Pair-wise Co
 * Robot size must be 20cm*20cm.
 * Its should lift 20g-50g weight.
 * It can be operable by wireless system.
+* It should handle different shapes of objects-cubical,cylindrical,spherical. 
 
 **Revised problem statement:**
-### "Design a pick and place robot for cargo warehouse industrialists which should be easily operable,should have fast average time setup,should be user friendly.Robot must have a size of 20cm*20cm, capable of lifting 20-50g of weight and should be have wireless controlling system."
+### "Design a pick and place robot for cargo warehouse industrialists which should be easily operable,should have fast average time setup,should be user friendly.Robot must have a size of 20cm*20cm, capable of lifting 20-50g weight,different shapes of objects like cubical,cylindrical,spherical and should be have wireless controlling system."
 
 ***
 
 ## 1.4 Establish functions
-* It should place the objects safely and properly.
-* It should move around easily to pick and place objects.
+* It should pick the objects.
+* It should move around easily to handle objects.
 * it should lift standard sized industrial objects.
 
-### Revised Problem Statement:"Design a pick and place robot for cargo warehouse industrialists which should be easily operable,should have fast average time setup,should be user friendly,should safely and properly place the objects.Robot must have a size of 20cm*20cm, capable of lifting 20-50g of weight, movable by wireless controlling system, it should move  easily to pick and place objects and it should also lift standard small to medium sized industrial objects".
+### Revised Problem Statement:"Design a pick and place robot for cargo warehouse industrialists which should safely and properly place the objects,should be easily operable,should have fast average time setup,& should be user friendly.Robot must have a size of 20cm*20cm, capable of lifting 20-50g of weight,different shapes of objects like cubical,cylindrical, spherical,and movable by wireless controlling system, it should move easily to handle the objects and it should also lift standard small to medium sized industrial objects".
 
 
