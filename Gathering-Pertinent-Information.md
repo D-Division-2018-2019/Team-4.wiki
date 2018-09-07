@@ -83,7 +83,13 @@ https://www.linkxpackaging.com/robot-pick-and-place-unloading-system/ <br>
 |10|Actuators like servo and stepper motors| |https://www.elprocus.com/pick-n-place-robot/ |
 |11|Controllers|controls the various parts based on sensor feedback| 
 <br>
-
+![Robotic arm](http://www.edgefx.in/wp-content/uploads/2014/12/Robotic-Arm.jpg)<br>
+<br>
+!(https://hackster.imgix.net/uploads/attachments/265368/img-20160609-wa0022_IbVgvRhmUL.jpg?auto=compress%2Cformat&w=680&h=510&fit=max)<br>
+<br>
+!(https://circuitdigest.com/sites/default/files/inlineimages/Arduino-Robotic-Arm-construction-using-cardboard-10.jpg)<br>
+<br>
+!
 ### **References**
 ***
 [1].Robotics online marketing team,(03/13/2018),Pick and Place Robots: What Are They Used For and How Do They Benefit Manufacturers?,https://www.robotics.org/blog-article.cfm/Pick-and-Place-Robots-What-Are-They-Used-For-and-How-Do-They-Benefit-Manufacturers/88<br>
@@ -100,4 +106,4 @@ https://www.linkxpackaging.com/robot-pick-and-place-unloading-system/ <br>
 [12].svsembedded,Published on Jan 13,2015,https://www.youtube.com/watch?v=t11rLHM9bnM <br>
 [13].palmisano,Published on Dec 26, 2012,https://www.youtube.com/watch?v=YaVlJA9d9tc <br>
 [14].Linx Packaging Systems,https://www.linkxpackaging.com/robot-pick-and-place-unloading-system/ <br>
-![Robotic arm](http://www.edgefx.in/wp-content/uploads/2014/12/Robotic-Arm.jpg)
+
