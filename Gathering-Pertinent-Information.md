@@ -44,7 +44,7 @@ Principle -A pick and place system is used with the help of a robotic arm which 
 A video displaying the application and use of pick and place robots. <br>
 https://www.youtube.com/watch?v=TOl0ZPexRhI [7]<br>
 4.-_**A DIY project on how to build simple arduino robotic arm**_<br>
-Principle -In this project, we have built a simple Robotic Arm, which is fully automated to do certain tasks. A microcontroller ,arduino uno ,and servo motors have been integrated used to make the robotic arm.
+Principle -In this project, we have built a simple Robotic Arm, which is fully automated to do certain tasks. A microcontroller ,arduino uno ,and servo motors have been integrated used to make the robotic arm.<br>
 https://www.electronicshub.org/robotic-arm/ [8]<br>
 5.-_**Importance and uses of Pick and place robots**_ <br>
 Video explaining uses of pick and place robot - (https://www.youtube.com/watch?time_continue=148&v=IfojHo9cVOk) [9]<br>
@@ -86,11 +86,11 @@ https://www.linkxpackaging.com/robot-pick-and-place-unloading-system/ <br>
 ![pick and place](https://hackster.imgix.net/uploads/attachments/265368/img-20160609-wa0022_IbVgvRhmUL.jpg?auto=compress%2Cformat&w=680&h=510&fit=max)<br>
 A Voice controlled pick and place robot [11]
 <br>
+![Arduino pick and place](https://cdn.instructables.com/FSH/TRZR/INUV6HNJ/FSHTRZRINUV6HNJ.LARGE.jpg?auto=webp&width=869)<br>
+Arduino Pick and place robot[5]<br>
 ![pick and place](https://circuitdigest.com/sites/default/files/inlineimages/Arduino-Robotic-Arm-construction-using-cardboard-10.jpg)<br>
 Robotic arm [15]
 <br>
-![Arduino pick and place](https://cdn.instructables.com/FSH/TRZR/INUV6HNJ/FSHTRZRINUV6HNJ.LARGE.jpg?auto=webp&width=869)<br>
-Arduino Pick and place robot[5]<br>
 ![Robotic arm](http://www.edgefx.in/wp-content/uploads/2014/12/Robotic-Arm.jpg)<br>
 <br>
 Robotic arm [16]
