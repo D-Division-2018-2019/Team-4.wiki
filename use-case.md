@@ -20,7 +20,8 @@
 |Moving the robot towards the required area|Move as the instructions given while holding the object|
 |Placing the object|Place the object in required area|
 
-##2.Turning off the robot
+##3.Turning off the robot
+
 |User|System|
 |----|------|
 |Switching OFF the power button|Stop taking power supply|
