@@ -77,7 +77,8 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 |sl.no|function|mean1|mean2|mean3|
 |-----|--------|-----|-----|-----|
-|1    |start the robot|through remote|through bluetooth|    |
-|2   |run the robot |through remote control|through bluetooth control|through programming|
-|3   |stop(switch off the robot)|through remote control|disconnecting the bluetooth|        |
+|1    |start the robot|through remote|through buttons/switch|through auto timmer|
+|2   |picking and placing the objects |through arm like structures|through  grippers|lifting stands hook stuctures|
+|3   |controls|through remote control|through joystick|through digital control like(bluetooth)|
+|4   |motors|     |      |       |
 
