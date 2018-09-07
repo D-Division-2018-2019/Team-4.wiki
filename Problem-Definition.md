@@ -88,8 +88,8 @@ Morphological chart
 |2.Control commands|2.Robot works as directed|
 
 Task associated with each function
-|Function 1|function 2|
-|----------|----------|
-|1.Reading the given command|1.Reading the given command|
-|2.Moving to required area|2.Pick and placing objects as directed|
+|sl. no|Function 1|function 2|
+|------|----------|----------|
+|1.|Reading the given command|Reading the given command|
+|2.|Moving to required area|Pick and placing objects as directed|
 
