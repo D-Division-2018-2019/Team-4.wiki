@@ -1,4 +1,4 @@
-|Inputs|outputs|
+|Inputs|Outputs|
 |------|-------|
 |1.Power supply|1.Robot ready to operate|
 |2.Control commands|2.Robot works as directed|
