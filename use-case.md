@@ -7,8 +7,7 @@
 
 ## **Black Box**
 
-
-![screenshot 12](https://user-images.githubusercontent.com/42489856/45203775-caaf6480-b29a-11e8-80a1-42f295493faa.png)
+![screenshot 16](https://user-images.githubusercontent.com/42489856/45226681-2a2e6400-b2dd-11e8-94d9-024c8282ed16.png)
 
 ### Functions of the system:
 1. Picking and Placing the objects through conveyor belt
