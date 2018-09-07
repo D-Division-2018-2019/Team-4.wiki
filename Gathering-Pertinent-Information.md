@@ -48,17 +48,18 @@ Principle -In this project, we have built a simple Robotic Arm, which is fully a
 https://www.electronicshub.org/robotic-arm/ [8]<br>
 5.-_**Importance and uses of Pick and place robots**_ <br>
 Video explaining uses of pick and place robot - (https://www.youtube.com/watch?time_continue=148&v=IfojHo9cVOk) [9]<br>
-6.- [10]_**DIY of an aurduino robotic arm**_ <br>
-Pinciple -
+6.-_**DIY of an aurduino robotic arm**_ <br>
+Pinciple -Here the robotic arm is controlled with the help of potentiometer and the potentiometer is used to control each servo motors.Here low powered servo motors are used to lift light objects whereas more powerful servo motors can be used to lift still heavy objects.<br>
 This gives us another solution for making an arduino enabled robotic arm. <br>
-https://circuitdigest.com/microcontroller-projects/diy-arduino-robotic-arm-tutorial <br>
-7.- [11]_**Arduino project**_ - A Voice controlled pick and place robot <br>
-A new idea about pick and place robot.<br>
-https://create.arduino.cc/projecthub/sagar-pawar/voice-controlled-pick-and-place-robot-aa9b18?ref=tag&ref_id=robot&offset=133 <br>
-8.- [12]_**An bluetooth controlled pick and place robot**_ <br>
-https://www.youtube.com/watch?v=t11rLHM9bnM <br>
-9.- [13]_**Various types of pick and place robot arms**_ <br>
-Several robot arms used on a factory line that pick and place boxes and other objects.<br>
+https://circuitdigest.com/microcontroller-projects/diy-arduino-robotic-arm-tutorial [10]<br>
+7.-_**Arduino project**_ - A Voice controlled pick and place robot <br>
+Principle -A bluetooth module is used and and arduino programming is used for configuring voice controls.Command is given through smartphone and after recieving the command the bluetooth module will pass it to arduino,based on command arduino will command the microcontroller.<br>
+https://create.arduino.cc/projecthub/sagar-pawar/voice-controlled-pick-and-place-robot-aa9b18?ref=tag&ref_id=robot&offset=133 [11]<br>
+8.-_**An bluetooth controlled pick and place robot**_ <br>
+Principle -The robot is handled with the help of bluetooth controller which in turn controls the microcontroller.<br>
+https://www.youtube.com/watch?v=t11rLHM9bnM [12]<br>
+9.-_**Various types of pick and place robot arms**_ <br>
+Several robot arms used on a factory line that pick and place boxes and other objects.[13]<br>
 https://www.youtube.com/watch?v=YaVlJA9d9tc <br>
 10.-[14]_**A pick and place robot utilised in industry**_ <br>
 Here pick and place robots are being used for increasing packaging efficiency <br>
