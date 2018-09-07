@@ -27,4 +27,7 @@
 |Switching OFF the power button|Stop taking power supply|
 |                              |Indicates by turning off the LED|
 
+### Functions of the system:
+1. Picking and Placing the objects through conveyor belt
+
 
