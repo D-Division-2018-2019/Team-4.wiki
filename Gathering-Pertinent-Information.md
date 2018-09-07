@@ -89,7 +89,7 @@ https://www.linkxpackaging.com/robot-pick-and-place-unloading-system/ <br>
 <br>
 ![pick and place](https://circuitdigest.com/sites/default/files/inlineimages/Arduino-Robotic-Arm-construction-using-cardboard-10.jpg)<br>
 <br>
-![
+![](https://cdn.instructables.com/FSH/TRZR/INUV6HNJ/FSHTRZRINUV6HNJ.LARGE.jpg?auto=webp&width=869)
 ### **References**
 ***
 [1].Robotics online marketing team,(03/13/2018),Pick and Place Robots: What Are They Used For and How Do They Benefit Manufacturers?,https://www.robotics.org/blog-article.cfm/Pick-and-Place-Robots-What-Are-They-Used-For-and-How-Do-They-Benefit-Manufacturers/88<br>
