@@ -5,5 +5,15 @@
 
 
 ##1.Turning on the robot
+
 |User|System|
-|----|
+|----|------|
+|Switching ON the power button|* Take power supply from the source|
+|                             |*indication through LED|
+
+##2. Picking and placing the robot
+
+|User|System|
+|----|------|
+|Moving the 
+
