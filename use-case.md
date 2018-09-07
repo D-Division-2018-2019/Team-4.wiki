@@ -4,14 +4,14 @@
 
 
 
-##1.Turning on the robot
+## 1.Turning on the robot
 
 |User|System|
 |----|------|
 |Switching ON the power button|* Take power supply from the source|
 |                             |*indication through LED|
 
-##2. Picking and placing the robot
+## 2. Picking and placing the robot
 
 |User|System|
 |----|------|
@@ -20,7 +20,7 @@
 |Moving the robot towards the required area|Move as the instructions given while holding the object|
 |Placing the object|Place the object in required area|
 
-##3.Turning off the robot
+## 3.Turning off the robot
 
 |User|System|
 |----|------|
