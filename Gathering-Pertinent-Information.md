@@ -81,15 +81,15 @@ https://www.linkxpackaging.com/robot-pick-and-place-unloading-system/ <br>
 |8|Arm Gripper| | |https://www.edgefx.in/how-to-make-robotic-arm-along-working/ |
 |9|plastic base and structure|
 |10|Actuators like servo and stepper motors| |https://www.elprocus.com/pick-n-place-robot/ |
-|11|Controllers|controls the various parts based on sensor feedback| 
-<br>
+|11|Controllers|controls the various parts based on sensor feedback| <br>
+
 ![Robotic arm](http://www.edgefx.in/wp-content/uploads/2014/12/Robotic-Arm.jpg)<br>
 <br>
-!(https://hackster.imgix.net/uploads/attachments/265368/img-20160609-wa0022_IbVgvRhmUL.jpg?auto=compress%2Cformat&w=680&h=510&fit=max)<br>
+![pick and place](https://hackster.imgix.net/uploads/attachments/265368/img-20160609-wa0022_IbVgvRhmUL.jpg?auto=compress%2Cformat&w=680&h=510&fit=max)<br>
 <br>
-!(https://circuitdigest.com/sites/default/files/inlineimages/Arduino-Robotic-Arm-construction-using-cardboard-10.jpg)<br>
+![pick and place](https://circuitdigest.com/sites/default/files/inlineimages/Arduino-Robotic-Arm-construction-using-cardboard-10.jpg)<br>
 <br>
-!
+![
 ### **References**
 ***
 [1].Robotics online marketing team,(03/13/2018),Pick and Place Robots: What Are They Used For and How Do They Benefit Manufacturers?,https://www.robotics.org/blog-article.cfm/Pick-and-Place-Robots-What-Are-They-Used-For-and-How-Do-They-Benefit-Manufacturers/88<br>
