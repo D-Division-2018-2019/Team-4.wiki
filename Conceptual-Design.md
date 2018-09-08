@@ -39,12 +39,12 @@ Task associated with each function
 ## Morphological chart
 
 |Sl.no|Function|Mean 1|Mean 2|Mean 3|Mean 4|
-|-----|--------|-----|-----|-----|-------|
-|1    |Switch ON or OFF the robot|Remote|Buttons/switch|Auto timer||
+|----|--------|-----|-----|-----|-------|
+|1   |Switch ON or OFF the robot|Remote|Buttons/switch|Auto timer||
 |2   |Picking and placing the objects |Arm like structures|Grippers|Lifting plates/stands|Hook stuctures|
 |3   |Controls|Remote control|Joystick|Digital control(bluetooth)|Voice detection|
-|4   |Movement|Wheel|Conveyor belt|       |
-|5   |Indication|LED|Bursor|Push button|
+|4   |Movement|Wheel|Conveyor belt|Dc motors|Stepper motors|
+|5   |Indication|LED|Buzzer||
 <br>
 # **Use Case Diagram**
 
