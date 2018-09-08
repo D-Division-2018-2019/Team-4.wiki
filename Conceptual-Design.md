@@ -84,5 +84,4 @@ Task associated with each function
 
 
 
-![img_20180908_084256](https://user-images.githubusercontent.com/42599192/45249814-e38c3a00-b2db-11e8-8fab-32bb20ad2119.jpg)
 
