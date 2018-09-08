@@ -41,12 +41,12 @@ Task associated with each function
 |Sl.no|Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |----|--------|-----|-----|-----|-------|
 |1   |Switch ON or OFF the robot|Remote|Buttons/switch|Auto timer||
-|2   |Picking and placing the objects |Arm like structures|Grippers|Lifting plates/stands|Hook stuctures|
+|2   |Picking and placing the objects |Fork lift|Grippers|Gripper lifting plates|Hook stuctures|
 |3   |Controls|Remote control|Joystick|Digital control(bluetooth)|Voice detection|
 |4   |Movement|Wheel|Conveyor belt|Dc motors|Stepper motors|
 |5   |Indication|LED|Buzzer||
 <br>
-# **Use Case Diagram**
+# Use Case Diagram
 
 ![screenshot 9](https://user-images.githubusercontent.com/42571378/45233949-f578d780-b2f1-11e8-9bf5-3b5049c0c88f.png)
 <br>
