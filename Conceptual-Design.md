@@ -32,8 +32,8 @@ Task associated with each function
 <br>
 ![screenshot 19](https://user-images.githubusercontent.com/42489856/45249574-34357e80-b340-11e8-9522-b10504ae96bf.png)
 <br>
-
-
+![screenshot 20](https://user-images.githubusercontent.com/42489856/45249577-516a4d00-b340-11e8-8176-4fd940d75587.png)
+<br>
 
 
 ## Morphological chart
