@@ -44,6 +44,7 @@ Task associated with each function
 |2   |Picking and placing the objects |Arm like structures|Grippers|Lifting plates/stands|Hook stuctures|
 |3   |Controls|Remote control|Joystick|Digital control(bluetooth)|Voice detection|
 |4   |Movement|Wheel|Conveyor belt|       |
+|5   |Indication|LED|Bursor|Push button|
 <br>
 # **Use Case Diagram**
 
