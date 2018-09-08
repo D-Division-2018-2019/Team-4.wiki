@@ -58,7 +58,7 @@ Task associated with each function
 |User|System|
 |----|------|
 |Switching ON the power button|* Take power supply from the source|
-|                             |* Indication through LED|
+|                             |* Indication |
 
 ## 2. Picking and placing the robot
 
@@ -74,7 +74,7 @@ Task associated with each function
 |User|System|
 |----|------|
 |Switching OFF the power button|Stop taking power supply|
-|                              |Indicates by turning off the LED|
+|                              |Indication|
 <br>
 
 ## **Designs**<br>
