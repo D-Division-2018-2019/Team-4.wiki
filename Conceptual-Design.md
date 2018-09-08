@@ -74,3 +74,8 @@ Task associated with each function
 |----|------|
 |Switching OFF the power button|Stop taking power supply|
 |                              |Indicates by turning off the LED|
+<br>
+**Design **<br>
+
+![img_20180908_081633698](https://user-images.githubusercontent.com/42489856/45249646-6398bb00-b341-11e8-8a11-c06ca72bda86.jpg)
+
