@@ -1,7 +1,6 @@
-# **Use Case Diagram**
+## **Problem Definition** <br>
 
-![screenshot 9](https://user-images.githubusercontent.com/42571378/45233949-f578d780-b2f1-11e8-9bf5-3b5049c0c88f.png)
-<br>
+"Design a pick and place robot for cargo warehouse industrialists which should safely and properly place the objects, should be easily operable, should have fast average time setup & should be user friendly. Robot must have a size of 20cm*20cm, capable of lifting 20-50g of weight, different shapes of objects like cubical,cylindrical, spherical and movable by wireless controlling system, it should move easily to handle the objects, it should also lift standard small to medium sized industrial objects and be able to indicate through LED".
 
 
 
@@ -27,6 +26,9 @@ Task associated with each function
 |1.|Reading the given command|Reading the given command|
 |2.|Moving to required area|Pick and placing objects as directed|
 
+### Glass Box
+
+
 
 ## Morphological chart
 
@@ -36,8 +38,11 @@ Task associated with each function
 |2   |Picking and placing the objects |Arm like structures|Grippers|Lifting plates/stands|Hook stuctures|
 |3   |Controls|Remote control|Joystick|Digital control(bluetooth)|Voice detection|
 |4   |Movement|Wheel|Conveyor belt|       |
- 
+<br>
+# **Use Case Diagram**
 
+![screenshot 9](https://user-images.githubusercontent.com/42571378/45233949-f578d780-b2f1-11e8-9bf5-3b5049c0c88f.png)
+<br>
 
 
 
