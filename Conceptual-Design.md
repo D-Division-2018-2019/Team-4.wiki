@@ -2,6 +2,35 @@
 
 "Design a pick and place robot for cargo warehouse industrialists which should safely and pick and properly place the objects, should be easily operable, should have fast average time setup & should be user friendly. Robot must have a size of 20cm*20cm, capable of lifting 20-50g of weight, different shapes of objects like cubical,cylindrical, spherical and movable by wireless controlling system, it should move easily to handle the objects, it should also lift standard small to medium sized industrial objects and be able to indicate through LED".
 
+# Use Case Diagram
+
+![screenshot 18](https://user-images.githubusercontent.com/42519447/45251117-6bb32380-b35e-11e8-8f9a-73943a211ad4.png)
+<br>
+
+
+
+## 1.Turning on the robot
+
+|User|System|
+|----|------|
+|Switching ON the power button|* Take power supply from the source|
+|                             |* Indication |
+
+## 2. Picking and placing the robot
+
+|User|System|
+|----|------|
+|Moving the robot towards the object|Move as the instructions given|
+|Picking the object through remote control| Pick as the instructions given|
+|Moving the robot towards the required area|Move as the instructions given while holding the object|
+|Placing the object|Place the object in required area|
+
+## 3.Turning off the robot
+
+|User|System|
+|----|------|
+|Switching OFF the power button|Stop taking power supply|
+|                              |Indication|
 
 
 |Inputs|Outputs|
@@ -46,35 +75,7 @@ Task associated with each function
 |4   |Movement|Wheel|Conveyor belt|Dc motors|Stepper motors|
 |5   |Indication|LED|Buzzer||
 <br>
-# Use Case Diagram
 
-![screenshot 9](https://user-images.githubusercontent.com/42571378/45233949-f578d780-b2f1-11e8-9bf5-3b5049c0c88f.png)
-<br>
-
-
-
-## 1.Turning on the robot
-
-|User|System|
-|----|------|
-|Switching ON the power button|* Take power supply from the source|
-|                             |* Indication |
-
-## 2. Picking and placing the robot
-
-|User|System|
-|----|------|
-|Moving the robot towards the object|Move as the instructions given|
-|Picking the object through remote control| Pick as the instructions given|
-|Moving the robot towards the required area|Move as the instructions given while holding the object|
-|Placing the object|Place the object in required area|
-
-## 3.Turning off the robot
-
-|User|System|
-|----|------|
-|Switching OFF the power button|Stop taking power supply|
-|                              |Indication|
 <br>
 
 ## **Designs**<br>
