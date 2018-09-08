@@ -82,14 +82,13 @@ Task associated with each function
 
 
 ### Design idea 1
-![screenshot 23](https://user-images.githubusercontent.com/42489856/45249700-37ca0500-b342-11e8-882c-4dad2f90276f.png)
-
+![new doc 2018-09-08 08 33 01_1](https://user-images.githubusercontent.com/42489856/45251848-aae77180-b36a-11e8-9334-e17b9522aed5.jpg)
 
 ### Design idea 2
 ![new doc 2018-09-08 08 33 01_2](https://user-images.githubusercontent.com/42519447/45250121-8d0a1480-b34a-11e8-9ab3-ed5fb281d0c0.jpg)
 
 ### Design idea 3
-![new doc 2018-09-08 08 33 01_3](https://user-images.githubusercontent.com/42489856/45250094-11a86300-b34a-11e8-9e8f-d77a425af26f.jpg)
+![new doc 2018-09-08 08 33 01_4](https://user-images.githubusercontent.com/42489856/45251851-ba66ba80-b36a-11e8-9bc8-0bf57cb8cbe5.jpg)
 
 ### Design idea 4
 ![new doc 2018-09-08 08 33 01_4](https://user-images.githubusercontent.com/42489856/45250096-179e4400-b34a-11e8-80bd-9a3ef92197dd.jpg)
