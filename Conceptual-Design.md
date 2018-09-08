@@ -1,6 +1,6 @@
 ## **Problem Definition** <br>
 
-"Design a pick and place robot for cargo warehouse industrialists which should safely and properly place the objects, should be easily operable, should have fast average time setup & should be user friendly. Robot must have a size of 20cm*20cm, capable of lifting 20-50g of weight, different shapes of objects like cubical,cylindrical, spherical and movable by wireless controlling system, it should move easily to handle the objects, it should also lift standard small to medium sized industrial objects and be able to indicate through LED".
+"Design a pick and place robot for cargo warehouse industrialists which should safely and pick and properly place the objects, should be easily operable, should have fast average time setup & should be user friendly. Robot must have a size of 20cm*20cm, capable of lifting 20-50g of weight, different shapes of objects like cubical,cylindrical, spherical and movable by wireless controlling system, it should move easily to handle the objects, it should also lift standard small to medium sized industrial objects and be able to indicate through LED".
 
 
 
@@ -26,7 +26,7 @@ Task associated with each function
 |1.|Reading the given command|Reading the given command|
 |2.|Moving to required area|Pick and placing objects as directed|
 
-### Glass Box
+## Glass Box
 
 ![screenshot 21](https://user-images.githubusercontent.com/42489856/45249565-fc2e3b80-b33f-11e8-931e-5ea6ea30b3d8.png)
 <br>
@@ -41,7 +41,7 @@ Task associated with each function
 |Sl.no|Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |----|--------|-----|-----|-----|-------|
 |1   |Switch ON or OFF the robot|Remote|Buttons/switch|Auto timer||
-|2   |Picking and placing the objects |Fork lift|Grippers|Gripper lifting plates|Hook stuctures|
+|2   |Picking and placing the objects |Fork lift|Grippers|Gripper mounting plates|Hook stuctures|
 |3   |Controls|Remote control|Joystick|Digital control(bluetooth)|Voice detection|
 |4   |Movement|Wheel|Conveyor belt|Dc motors|Stepper motors|
 |5   |Indication|LED|Buzzer||
