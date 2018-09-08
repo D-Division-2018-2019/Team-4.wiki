@@ -46,7 +46,8 @@
 
 
 ### Functions of the system:
-1. Picking and Placing the objects through conveyor belt
+1. Picking and Placing the objects through conveyor belt.
+2. Indication of work done
 
 Task associated with each function
 
@@ -72,8 +73,7 @@ Task associated with each function
 |1   |Switch ON or OFF the robot|Remote|Buttons/switch|Auto timer||
 |2   |Picking and placing the objects |Fork lift|Grippers|Gripper mounting plates|Hook stuctures|
 |3   |Controls|Remote control|Joystick|Digital control(bluetooth)|Voice detection|
-|4   |Movement|Wheel|Conveyor belt|Dc motors|Stepper motors|
-|5   |Indication|LED|Buzzer||
+|4   |Indication|LED|Buzzer|Voice|Display|
 <br>
 
 <br>
