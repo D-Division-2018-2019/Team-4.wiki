@@ -32,7 +32,7 @@
 |Switching OFF the power button|Stop taking power supply|
 |                              |Indication|
 
-
+### Inputs and outputs of the system
 |Inputs|Outputs|
 |------|-------|
 |1.Power supply|1.Robot ready to operate|
