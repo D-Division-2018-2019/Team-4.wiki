@@ -1,3 +1,10 @@
+# **Use Case Diagram**
+
+![screenshot 9](https://user-images.githubusercontent.com/42571378/45233949-f578d780-b2f1-11e8-9bf5-3b5049c0c88f.png)
+<br>
+
+
+
 |Inputs|Outputs|
 |------|-------|
 |1.Power supply|1.Robot ready to operate|
@@ -31,18 +38,6 @@ Task associated with each function
 |4   |Movement|Wheel|Conveyor belt|       |
  
 
-
-
-
-
-
-
-
-
-# **Use Case Diagram**
-
-![screenshot 9](https://user-images.githubusercontent.com/42571378/45233949-f578d780-b2f1-11e8-9bf5-3b5049c0c88f.png)
-<br>
 
 
 
