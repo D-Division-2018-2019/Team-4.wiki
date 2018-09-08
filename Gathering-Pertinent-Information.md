@@ -34,29 +34,29 @@ Fig.2[4]<br>
 ***
 
 1.-_**An Arduino project**_ - <br>
-Principle - The Robotic arm kit is made of two section. The bottom driving unit takes the robot to left, right, forward and backward motion. The top gripper unit is to pick and place any object. The driving unit has two motors and also the gripper unit has two motors.The robot is connected to the smartphone via bluetooth and takes command from that. Each time when we touch the button on the screen of the phone, robot activates in action.<br>
+**Principle** - The Robotic arm kit is made of two section. The bottom driving unit takes the robot to left, right, forward and backward motion. The top gripper unit is to pick and place any object. The driving unit has two motors and also the gripper unit has two motors.The robot is connected to the smartphone via bluetooth and takes command from that. Each time when we touch the button on the screen of the phone, robot activates in action.<br>
 https://www.instructables.com/id/Arduino-Pick-N-Place-Android-Robot/  [5]<br>
 2.-_**A pick and place robot vehicle**_ - <br>
-Principle -This project gives us idea about the working of pick and place robot and the software needed for configuring the robot.The robot will have an arm integrated with it and actuation of robotic arm is done with help of DC motors.<br>
+**Principle** -This project gives us idea about the working of pick and place robot and the software needed for configuring the robot.The robot will have an arm integrated with it and actuation of robotic arm is done with help of DC motors.<br>
 https://www.skyfilabs.com/project-ideas/pick-and-place-robot-vehicle [6] <br>
 3.-_**A pick and place system**_<br>
-Principle -A pick and place system is used with the help of a robotic arm which places the required object. <br>
+**Principle** -A pick and place system is used with the help of a robotic arm which places the required object. <br>
 A video displaying the application and use of pick and place robots. <br>
 https://www.youtube.com/watch?v=TOl0ZPexRhI [7]<br>
 4.-_**A DIY project on how to build simple arduino robotic arm**_<br>
-Principle -In this project, we have built a simple Robotic Arm, which is fully automated to do certain tasks. A microcontroller ,arduino uno ,and servo motors have been integrated used to make the robotic arm.<br>
+**Principle** -In this project, we have built a simple Robotic Arm, which is fully automated to do certain tasks. A microcontroller ,arduino uno ,and servo motors have been integrated used to make the robotic arm.<br>
 https://www.electronicshub.org/robotic-arm/ [8]<br>
 5.-_**Importance and uses of Pick and place robots**_ <br>
 Video explaining uses of pick and place robot - (https://www.youtube.com/watch?time_continue=148&v=IfojHo9cVOk) [9]<br>
 6.-_**DIY of an aurduino robotic arm**_ <br>
-Pinciple -Here the robotic arm is controlled with the help of potentiometer and the potentiometer is used to control each servo motors.Here low powered servo motors are used to lift light objects whereas more powerful servo motors can be used to lift still heavy objects.<br>
+**Principle** -Here the robotic arm is controlled with the help of potentiometer and the potentiometer is used to control each servo motors.Here low powered servo motors are used to lift light objects whereas more powerful servo motors can be used to lift still heavy objects.<br>
 This gives us another solution for making an arduino enabled robotic arm. <br>
 https://circuitdigest.com/microcontroller-projects/diy-arduino-robotic-arm-tutorial [10]<br>
 7.-_**Arduino project**_ - A Voice controlled pick and place robot <br>
-Principle -A bluetooth module is used and and arduino programming is used for configuring voice controls.Command is given through smartphone and after recieving the command the bluetooth module will pass it to arduino,based on command arduino will command the microcontroller.<br>
+**Principle** -A bluetooth module is used and and arduino programming is used for configuring voice controls.Command is given through smartphone and after recieving the command the bluetooth module will pass it to arduino,based on command arduino will command the microcontroller.<br>
 https://create.arduino.cc/projecthub/sagar-pawar/voice-controlled-pick-and-place-robot-aa9b18?ref=tag&ref_id=robot&offset=133 [11]<br>
 8.-_**An bluetooth controlled pick and place robot**_ <br>
-Principle -The robot is handled with the help of bluetooth controller which in turn controls the microcontroller.<br>
+**Principle** -The robot is handled with the help of bluetooth controller which in turn controls the microcontroller.<br>
 https://www.youtube.com/watch?v=t11rLHM9bnM [12]<br>
 9.-_**Various types of pick and place robot arms**_ <br>
 Several robot arms used on a factory line that pick and place boxes and other objects.[13]<br>
