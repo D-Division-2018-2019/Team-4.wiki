@@ -57,14 +57,7 @@ Task associated with each function
 |2.|Moving to required area|Pick and placing objects as directed|
 
 ## Glass Box
-
-![screenshot 21](https://user-images.githubusercontent.com/42489856/45249565-fc2e3b80-b33f-11e8-931e-5ea6ea30b3d8.png)
-<br>
-![screenshot 19](https://user-images.githubusercontent.com/42489856/45249574-34357e80-b340-11e8-9522-b10504ae96bf.png)
-<br>
-![screenshot 20](https://user-images.githubusercontent.com/42489856/45249577-516a4d00-b340-11e8-8176-4fd940d75587.png)
-<br>
-
+![screenshot 21](https://user-images.githubusercontent.com/42489856/45348836-4e37c100-b5cd-11e8-81f9-f958858bdef4.png)
 
 ## Morphological chart
 
