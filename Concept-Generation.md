@@ -75,7 +75,8 @@ Task associated with each function
 
 
 ### Design idea 1
-![new doc 2018-09-08 08 33 01_1](https://user-images.githubusercontent.com/42489856/45251848-aae77180-b36a-11e8-9334-e17b9522aed5.jpg)
+![new doc 2018-09-15 10 46 40_1](https://user-images.githubusercontent.com/42489856/45582862-04a0ec00-b8d5-11e8-9bd8-dc278695db7a.jpg)
+
 
 ### Design idea 2
 
