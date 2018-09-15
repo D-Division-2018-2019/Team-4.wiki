@@ -65,7 +65,7 @@ Task associated with each function
 |----|--------|-----|-----|-----|-------|
 |1   |Switch ON or OFF the robot|Remote|Buttons/switch|Auto timer||
 |2   |Picking and placing the objects |Fork lift|Grippers|Gripper mounting plates|Hook stuctures|
-|3   |Controls|Remote control|Joystick|Digital control(bluetooth)|Voice detection|
+|3   |Controls|Remote control|Digital control(bluetooth)|Voice detection|
 |4   |Indication|LED|Buzzer|Voice|Display|
 <br>
 
