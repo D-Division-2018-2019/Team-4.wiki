@@ -1,3 +1,20 @@
+### Design idea 1
+![new doc 2018-09-15 10 46 40_1](https://user-images.githubusercontent.com/42489856/45582862-04a0ec00-b8d5-11e8-9bd8-dc278695db7a.jpg)
+
+
+### Design idea 2
+
+![new doc 2018-09-15 08 22 14_1](https://user-images.githubusercontent.com/42489856/45581751-5dff2000-b8c1-11e8-8908-74c7261b0588.jpg)
+
+
+
+### Design idea 3
+![new doc 2018-09-08 08 33 01_4](https://user-images.githubusercontent.com/42489856/45250096-179e4400-b34a-11e8-80bd-9a3ef92197dd.jpg)
+
+### Design idea 4
+
+![new doc 2018-09-08 08 33 01_2](https://user-images.githubusercontent.com/42519447/45250121-8d0a1480-b34a-11e8-9ab3-ed5fb281d0c0.jpg)
+
 # **Identified & Prioritized Objectives**
 1.Safety<br>
 2.Movement/Portability<br>
