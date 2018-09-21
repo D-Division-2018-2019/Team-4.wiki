@@ -64,8 +64,8 @@ Task associated with each function
 |Sl.no|Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |----|--------|-----|-----|-----|-------|
 |1   |Switch ON or OFF the robot|Remote|Buttons/switch|Auto timer||
-|2   |Picking and placing the objects |Fork lift|Grippers|Gripper mounting plates|Hook stuctures|
-|3   |Controls|Remote control|Digital control(bluetooth)|Voice detection|
+|2   |Picking and placing the objects |Fork lift|Grippers|Rack and pinion|conveyor belt|
+|3   |Sensors|ultrasonic|laser detection|Sound detection|
 |4   |Indication|LED|Buzzer|Voice|Display|
 <br>
 
