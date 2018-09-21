@@ -40,6 +40,8 @@
 |- score|6|16|8|
 |Total|18|-2|12|
 
+**The best concept selected is 1.**
+
 # Justification 
 |Design Idea no.|Objective|Score given|Justification|
 |---------------|---------|-----------|-------------|
