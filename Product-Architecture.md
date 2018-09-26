@@ -1,4 +1,6 @@
 ## Clustering :-
+![screenshot 23](https://user-images.githubusercontent.com/42519447/46068892-daceab80-c197-11e8-86dd-0de5fbf06be3.png)
+
 
 
 # Subsystems Involved
