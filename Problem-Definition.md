@@ -8,12 +8,12 @@
 |------------------|-----------------------|-----------------------------------|
 |1.What is the use of the robot?|Pick and place objects|
 |2.what features are expected?|LED Indication|Identify client's objectives|
-|3.what should be the size of the robot?|20cm*20cm|
+|3.what should be the size of the robot?|30cm*25cm*25cm|
 |4.How to control the robot?|wireless operation|
 |                                       |
 |5.What is the max. height upto which the robot can place the objects?|min. 10cm |
 |6.How much weight it should lift?|20g-50g|Identify Constraints|
-|7.what is the shape of the objects it should lift ?|cubical,cylindrical,spherical,triangle|
+|7.what is the shape of the objects it should lift ?|cubical,cylindrical,spherical|
 |                                     |
 |8.How should the robot be - stationary or movable?|Stationary|Establish functions|
 |9.what type of objects should the robot lift?|small to medium sized industrial objects|
