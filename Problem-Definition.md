@@ -8,7 +8,7 @@
 |------------------|-----------------------|-----------------------------------|
 |1.What is the use of the robot?|Pick and place objects|
 |2.what features are expected?|LED Indication|Identify client's objectives|
-|3.what should be the size of the robot?|30cm*25cm*25cm|
+|3.what should be the size of the robot?|30cm * 25cm * 25cm|
 |4.How to control the robot?|wireless operation|
 |                                       |
 |5.What is the max. height upto which the robot can place the objects?|min. 10cm |
