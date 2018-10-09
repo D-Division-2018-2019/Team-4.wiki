@@ -2,7 +2,7 @@
 
 ![screenshot 28](https://user-images.githubusercontent.com/42519447/46627254-7af0e100-cb57-11e8-9f54-531b066ea972.png)
 
-##Bill of materials
+## Bill of materials
 
 |Sl.Np|Part name|Material with which the the part is made of|Description about the part|Quantity required|Fabrication process if needed|
 |-----|---------|-------------------------------------------|--------------------------|-----------------|-----------------------------------|
