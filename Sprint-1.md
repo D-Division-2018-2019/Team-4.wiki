@@ -11,3 +11,7 @@
 |3|Conveyor belt|Rubber sheet|Long-30cm and width-25cm|1|Cutting|
 |4|IR sensor|--||1|--|
 |5|DC geared motor|--|12V,10rpm|2|--|
+
+## Circuit Diagram
+
+![screenshot 33](https://user-images.githubusercontent.com/42519447/46650564-a0fb9d00-cbba-11e8-8c93-5f6e89b7ca65.png)
