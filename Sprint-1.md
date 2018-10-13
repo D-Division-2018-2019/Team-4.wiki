@@ -9,8 +9,9 @@
 |1|Central body|Acrylic sheet|Tough,(30*25*25)cm|1|Cutting and bending|
 |2|Rack|Acrylic sheet|Tough,High strength|Long-26cm,Width-2cm|1|Cutting|
 |3|Conveyor belt|Rubber sheet|Long-30cm and width-25cm|1|Cutting|
-|4|IR sensor|--||1|--|
+|4|IR sensor|--|__|1|--|
 |5|DC geared motor|--|12V,10rpm|2|--|
+|6|Servo motor|--|--|
 |6|Nut and bolt|Metal|d=4mm|10|--|
 ## Circuit Diagram
 
