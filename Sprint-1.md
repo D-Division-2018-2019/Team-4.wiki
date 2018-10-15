@@ -15,4 +15,4 @@
 |6|Nut and bolt|Metal|d=4mm|10|--|
 ## Circuit Diagram
 
-![screenshot 33](https://user-images.githubusercontent.com/42519447/46650564-a0fb9d00-cbba-11e8-8c93-5f6e89b7ca65.png)
+![screenshot 47](https://user-images.githubusercontent.com/42519447/46970847-f6aed880-d0d7-11e8-82f8-b595a946764b.png)
