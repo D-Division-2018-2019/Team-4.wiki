@@ -4,7 +4,7 @@
 
 ## Bill of materials
 
-|Sl.Np|Part name|Material with which the the part is made of|Description about the part|Quantity required|Fabrication process if needed|
+|Sl.No|Part name|Material with which the the part is made of|Description about the part|Quantity required|Fabrication process if needed|
 |-----|---------|-------------------------------------------|--------------------------|-----------------|-----------------------------------|
 |1|Base|Acrylic sheet|22cm * 17cm * 4mm|1|Drilling|
 |2|C-Clamp|Aluminium|20cm * 5cm|2|Drilling|
