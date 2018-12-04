@@ -1,7 +1,7 @@
 ## Flow chart
 ![spr 3](https://user-images.githubusercontent.com/42519447/49450472-12467d80-f803-11e8-9c37-39ff46b5f343.png)
 
-##Bill of materials
+## Bill of materials
 
 |Sl.No|Part name|Material with which the the part is made of|Description about the part|Quantity required|Fabrication process if needed|
 |-----|---------|-------------------------------------------|--------------------------|-----------------|-----------------------------------|
