@@ -14,6 +14,11 @@
 |8|Colour sensor|--|--|1|--|
 |9|Wires|Copper|Juction wires|20|--|
 |10|Motor clamp|Steel alloy|--|2|--|
+|11|Adapter|--|12V,2A|1|--|
 
 ##Circuit diagram
 ![screenshot 3](https://user-images.githubusercontent.com/42519447/49462030-18485880-f81b-11e8-89a3-0693ab7914b6.png)
+
+## Building phase
+
+![sprt 2](https://user-images.githubusercontent.com/42519447/49466650-9e1dd100-f826-11e8-9219-afea7d03b578.jpg)
