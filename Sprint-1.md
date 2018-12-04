@@ -13,6 +13,7 @@
 |5|Servo motor|--|--|1|--|
 |6|L-Clamp|Steel alloy|Tough|10|Bending|
 |7|Bolts|Steel alloy|d=4mm,75mm|15|--|
+|
 |8|Nuts|Steel alloy|d=4mm|4|--|
 |90|Bolts|Steel alloy|d=5mm,25mm|10|--|
 |10|Nuts|Steel alloy|d=5mm|12|--|
