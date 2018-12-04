@@ -14,7 +14,7 @@
 |7|Sleeves|Polythene|d=5mm, l=5cm|2|--|
 |8|Adapter| --|12V,1A|1|--|
 
-##Circuit diagram
+## Circuit diagram
 ![screenshot 4](https://user-images.githubusercontent.com/42519447/49462177-69f0e300-f81b-11e8-8a1d-61a82058eb79.png)
 
 ## Building phase
