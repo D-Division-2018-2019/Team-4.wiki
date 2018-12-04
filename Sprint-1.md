@@ -6,13 +6,14 @@
 
 |Sl.Np|Part name|Material with which the the part is made of|Description about the part|Quantity required|Fabrication process if needed|
 |-----|---------|-------------------------------------------|--------------------------|-----------------|-----------------------------------|
-|1|Central body|Acrylic sheet|Tough,(30*25*25)cm|1|Cutting and bending|
-|2|Rack|Acrylic sheet|Tough,High strength|Long-26cm,Width-2cm|1|Cutting|
-|3|Conveyor belt|Rubber sheet|Long-30cm and width-25cm|1|Cutting|
-|4|IR sensor|--|__|1|--|
+|1||Acrylic sheet|Tough,High strength|22cm * 17cm * 4mm|1|Drilling|
+|2|Wall|Aluminium|20cm * 5cm|2|Drilling|
+|3|Conveyor belt|Elastic bandage cloth|10cm width|1|Cutting|
+|4|IR sensor|--|--||--|
 |5|DC geared motor|--|12V,10rpm|2|--|
-|6|Servo motor|--|--|
+|6|Servo motor|--|--|1|--|
 |6|Nut and bolt|Metal|d=4mm|10|--|
+
 ## Circuit Diagram
 
 ![screenshot 47](https://user-images.githubusercontent.com/42519447/46970847-f6aed880-d0d7-11e8-82f8-b595a946764b.png)
