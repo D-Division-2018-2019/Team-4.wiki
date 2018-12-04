@@ -5,8 +5,8 @@
 |Sl.No|Part name|Material with which the the part is made of|Description about the part|Quantity required|Fabrication process if needed|
 |-----|---------|-------------------------------------------|--------------------------|-----------------|----------------------------|
 |1|Arduino Mega|--|--|1|--|
-|2|Nuts|Steel alloy|2mm * 20mm|4|--|
-|3|Bolts|Steel alloy|2mm|4|--|
+|2|Nuts|Steel alloy|2mm|4|--|
+|3|Bolts|Steel alloy|2mm * 20mm|4|--|
 |4|DC motor|--|--|2|--|
 |5|Rack|Polythene|--|1|--|
 |6|Pinion|Polyethene|--|1|--|
