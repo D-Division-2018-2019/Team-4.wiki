@@ -1,7 +1,8 @@
-## Flow Chart
+## Planning Phase
+### Flow Chart
 ![spr 2](https://user-images.githubusercontent.com/42519447/49450298-bbd93f00-f802-11e8-9a5e-b26c7336f644.png)
 
-## Bill of materials
+### Bill of materials
 |Sl.No|Part name|Material with which the the part is made of|Description about the part|Quantity required|Fabrication process if needed|
 |-----|---------|-------------------------------------------|--------------------------|-----------------|----------------------------|
 |1|Arduino Mega|--|--|1|--|
@@ -16,7 +17,7 @@
 |10|Motor clamp|Steel alloy|--|2|--|
 |11|Adapter|--|12V,2A|1|--|
 
-##Circuit diagram
+### Circuit diagram
 ![screenshot 3](https://user-images.githubusercontent.com/42519447/49462030-18485880-f81b-11e8-89a3-0693ab7914b6.png)
 
 ## Building phase
