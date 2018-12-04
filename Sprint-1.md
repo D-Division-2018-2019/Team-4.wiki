@@ -1,8 +1,9 @@
-## Flow Chart
+## Planning phase
+### Flow Chart
 
 ![spr 1](https://user-images.githubusercontent.com/42519447/49450169-787ed080-f802-11e8-8bf0-85dfee45717a.png)
 
-## Bill of materials
+### Bill of materials
 
 |Sl.No|Part name|Material with which the the part is made of|Description about the part|Quantity required|Fabrication process if needed|
 |-----|---------|-------------------------------------------|--------------------------|-----------------|-----------------------------------|
@@ -21,6 +22,6 @@
 |13|Motor clamp|Steel alloy|--|2|--|
 |14|Washers|Steel alloy|d=5mm|10|--|
 
-## Circuit Diagram
+### Circuit Diagram
 
 ![screenshot 47](https://user-images.githubusercontent.com/42519447/46970847-f6aed880-d0d7-11e8-82f8-b595a946764b.png)
