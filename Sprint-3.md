@@ -1,8 +1,9 @@
 ## Planning Phase
-                                                ### Flow chart
+
+### Flow chart
 ![spr 3](https://user-images.githubusercontent.com/42519447/49450472-12467d80-f803-11e8-9c37-39ff46b5f343.png)
 
-                                            ### Bill of materials
+ ### Bill of materials
 
 |Sl.No|Part name|Material with which the the part is made of|Description about the part|Quantity required|Fabrication process if needed|
 |-----|---------|-------------------------------------------|--------------------------|-----------------|-----------------------------------|
@@ -15,7 +16,7 @@
 |7|Sleeves|Polythene|d=5mm, l=5cm|2|--|
 |8|Adapter| --|12V,1A|1|--|
 
-                                                 ### Circuit diagram
+### Circuit diagram
 ![screenshot 4](https://user-images.githubusercontent.com/42519447/49462177-69f0e300-f81b-11e8-8a1d-61a82058eb79.png)
 
 ## Building phase
