@@ -8,11 +8,12 @@
 |2|Nuts|Steel alloy|2mm|4|--|
 |3|Bolts|Steel alloy|2mm * 20mm|4|--|
 |4|DC motor|--|--|2|--|
-|5|Rack|Polythene|--|1|--|
-|6|Pinion|Polyethene|--|1|--|
-|7|Colour sensor|--|--|1|--|
-|8|Wires|Copper|Juction wires|20|--|
-|9|Motor clamp|Steel alloy|--|2|--|
+|5|Motor Driver|--|--|1|--|
+|6|Rack|Polythene|--|1|--|
+|7|Pinion|Polyethene|--|1|--|
+|8|Colour sensor|--|--|1|--|
+|9|Wires|Copper|Juction wires|20|--|
+|10|Motor clamp|Steel alloy|--|2|--|
 
 ##Circuit diagram
 ![screenshot 3](https://user-images.githubusercontent.com/42519447/49462030-18485880-f81b-11e8-89a3-0693ab7914b6.png)
