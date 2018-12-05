@@ -31,6 +31,10 @@
 
 ![sprt 2](https://user-images.githubusercontent.com/42519447/49466650-9e1dd100-f826-11e8-9219-afea7d03b578.jpg)
 
+### Sprint Testing
+
+In this sprint we tested how accurately the robot pushes the object from the conveyor belt, detects its colour and moves accordingly to drop the objects in the respective bins.
+
 
 
 
