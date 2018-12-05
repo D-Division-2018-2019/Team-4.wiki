@@ -19,7 +19,7 @@
 |10|Nuts|Steel alloy|d=5mm|12|--|
 |11|Bolts|Steel alloy|d=5mm,75mm|2|--|
 |12|Sleeves|Polythene|d=5mm|2|--|
-|13|Motor clamp|Steel alloy|--|2|--|
+|13|Motor clamp|Steel alloy|--|4|--|
 |14|Washers|Steel alloy|d=5mm|10|--|
 
 ### Circuit Diagram
