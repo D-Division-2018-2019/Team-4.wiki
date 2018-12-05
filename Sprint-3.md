@@ -27,3 +27,7 @@
 
 ![sprt 3](https://user-images.githubusercontent.com/42519447/49466481-34052c00-f826-11e8-81e6-defa36a1649f.jpg)
 
+### Sprint Testing
+
+In this sprint we tested for the proper functionality of the conveyor belt from which the objects are picked.
+
