@@ -30,3 +30,6 @@
 
 ![screenshot](https://user-images.githubusercontent.com/42489856/49482560-ae997000-f855-11e8-9dd0-0382f0012950.png)
 
+### Sprint testing 
+In this sprint we tested for robot's accuracy to stop near the bins by detectig the ir sensor.
+
