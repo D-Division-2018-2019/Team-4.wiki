@@ -25,3 +25,8 @@
 ### Circuit Diagram
 
 ![screenshot 47](https://user-images.githubusercontent.com/42519447/46970847-f6aed880-d0d7-11e8-82f8-b595a946764b.png)
+
+### 3D model
+
+![screenshot](https://user-images.githubusercontent.com/42489856/49482560-ae997000-f855-11e8-9dd0-0382f0012950.png)
+
