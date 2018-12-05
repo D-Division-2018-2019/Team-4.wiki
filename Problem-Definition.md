@@ -9,7 +9,7 @@
 |1.What is the use of the robot?|Pick and place objects|
 |2.what features are expected?|LED Indication|Identify client's objectives|
 |3.what should be the size of the robot?|30cm * 25cm * 25cm|
-|4.How to control the robot?|wireless operation|
+|4.How to control the robot?|Automatic|
 |                                       |
 |5.What is the max. height upto which the robot can place the objects?|min. 10cm |
 |6.How much weight it should lift?|20g-50g|Identify Constraints|
@@ -60,9 +60,9 @@ Priority among various objectives is set through a technique called Pair-wise Co
 ***
 
 ### 1.3 Identify Constraints
-* Robot size must be 20cm*20cm.
+* Robot size must be 30cm*20cm.
 * Its should lift 20g-50g weight.
-* It should handle different shapes of objects-cubical,cylindrical,spherical. 
+* It should handle different shapes of objects-cubical,triangular. 
 
 **Revised problem statement:**
 ### "Design a pick and place robot for cargo warehouse industrialists which should be safe, easily operable,should have fast average time setup,should be user friendly.Robot must have a size of 20cm*20cm, capable of lifting 20-50g weight,different shapes of objects like cubical,cylindrical,spherical."
@@ -73,7 +73,6 @@ Priority among various objectives is set through a technique called Pair-wise Co
 * It should pick the objects.
 * It should move around easily to handle objects.
 * It should lift standard sized industrial objects.
-* It should indicate the completion of work through LED.
 
 ### Revised Problem Statement:"Design a pick and place robot for cargo warehouse industrialists which should safely and properly place the objects, should be easily operable, should have fast average time setup & should be user friendly. Robot must have a size of 30cm * 25cm, capable of lifting 20-50g of weight, different shapes of objects like cubical, triangular and automatically movable. it should move easily to handle the objects, it should also lift standard small to medium sized industrial objects".
 
