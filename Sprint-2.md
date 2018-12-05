@@ -20,10 +20,17 @@
 ### Circuit diagram
 ![screenshot 3](https://user-images.githubusercontent.com/42519447/49462030-18485880-f81b-11e8-89a3-0693ab7914b6.png)
 
+### 3D Model
+
+![screenshot](https://user-images.githubusercontent.com/42489856/49482612-e6081c80-f855-11e8-9bea-dcf7ff3d1c5d.png)
+![screenshot 3](https://user-images.githubusercontent.com/42489856/49482618-ea343a00-f855-11e8-91b4-181578435739.png)
+![screenshot 32](https://user-images.githubusercontent.com/42489856/49482621-ee605780-f855-11e8-8155-2424470ed126.png)
+
+
 ## Building phase
 
 ![sprt 2](https://user-images.githubusercontent.com/42519447/49466650-9e1dd100-f826-11e8-9219-afea7d03b578.jpg)
 
-### 3D Model 
+
 
 
